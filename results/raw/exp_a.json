@@ -1,0 +1,4342 @@
+{
+ "synthetic_gaze": true,
+ "notes": [],
+ "rows": [
+  {
+   "experiment": "A",
+   "clip": "call-desk.mp4",
+   "res": 360,
+   "frames": 90,
+   "fovea_deg": 5.0,
+   "seed": 1,
+   "start_s": 0.0,
+   "synthetic_gaze": true,
+   "baseline_target_kbps": 500,
+   "baseline": {
+    "bytes": 181512,
+    "kbps": 484.032,
+    "frames_encoded": 90,
+    "frames_dropped": 0,
+    "keyframes": 2,
+    "max_frame_bytes": 18374,
+    "foveal_psnr": {
+     "mean": 46.433975552602874,
+     "worst": 39.03492547160238
+    },
+    "full_psnr": {
+     "mean": 46.528616254002515,
+     "worst": 38.339874602295836
+    },
+    "periph_psnr": {
+     "mean": 46.62929121806448,
+     "worst": 38.15052377819529
+    },
+    "foveal_ssim": {
+     "mean": 0.9894361193350155,
+     "worst": 0.9716466326862598
+    },
+    "full_ssim": {
+     "mean": 0.9907832888888892,
+     "worst": 0.966393
+    },
+    "periph_ssim": {
+     "mean": 0.9910504656470689,
+     "worst": 0.9649037443602028
+    },
+    "foveal_psnr_of_mean_mse": 45.1396017694148,
+    "disc_area_frac_mean": 0.15201075424382718,
+    "kbps_target": 500
+   },
+   "goal_foveal_psnr": 45.933975552602874,
+   "tol_db": 0.5,
+   "probes": [
+    {
+     "bytes": 183120,
+     "kbps": 488.32,
+     "frames_encoded": 90,
+     "frames_dropped": 0,
+     "keyframes": 2,
+     "max_frame_bytes": 17462,
+     "foveal_psnr": {
+      "mean": 44.16622096536839,
+      "worst": 39.068461891678254
+     },
+     "full_psnr": {
+      "mean": 26.55363561170994,
+      "worst": 25.03407617638644
+     },
+     "periph_psnr": {
+      "mean": 25.852408774882147,
+      "worst": 24.524573087401894
+     },
+     "foveal_ssim": {
+      "mean": 0.9840001664187944,
+      "worst": 0.9621670776317575
+     },
+     "full_ssim": {
+      "mean": 0.829473011111111,
+      "worst": 0.78461
+     },
+     "periph_ssim": {
+      "mean": 0.8022783905906328,
+      "worst": 0.7587920747035823
+     },
+     "foveal_psnr_of_mean_mse": 43.086358573642336,
+     "disc_area_frac_mean": 0.15201075424382718,
+     "kbps_target": 500
+    }
+   ],
+   "glance": null,
+   "reached": false,
+   "percent_saved": null
+  },
+  {
+   "experiment": "A",
+   "clip": "call-desk.mp4",
+   "res": 720,
+   "frames": 90,
+   "fovea_deg": 5.0,
+   "seed": 1,
+   "start_s": 0.0,
+   "synthetic_gaze": true,
+   "baseline_target_kbps": 2500,
+   "baseline": {
+    "bytes": 860982,
+    "kbps": 2295.952,
+    "frames_encoded": 90,
+    "frames_dropped": 0,
+    "keyframes": 2,
+    "max_frame_bytes": 50589,
+    "foveal_psnr": {
+     "mean": 48.834804444019866,
+     "worst": 41.25550245718699
+    },
+    "full_psnr": {
+     "mean": 49.23162467275786,
+     "worst": 43.079303825480046
+    },
+    "periph_psnr": {
+     "mean": 49.404958571866025,
+     "worst": 43.44577974466367
+    },
+    "foveal_ssim": {
+     "mean": 0.9911702228085608,
+     "worst": 0.9725343757409877
+    },
+    "full_ssim": {
+     "mean": 0.9928844888888888,
+     "worst": 0.982256
+    },
+    "periph_ssim": {
+     "mean": 0.9932217720475284,
+     "worst": 0.9836491916593562
+    },
+    "foveal_psnr_of_mean_mse": 47.29234968110152,
+    "disc_area_frac_mean": 0.1520101273148148,
+    "kbps_target": 2500
+   },
+   "goal_foveal_psnr": 48.334804444019866,
+   "tol_db": 0.5,
+   "probes": [
+    {
+     "bytes": 874863,
+     "kbps": 2332.968,
+     "frames_encoded": 90,
+     "frames_dropped": 0,
+     "keyframes": 2,
+     "max_frame_bytes": 72499,
+     "foveal_psnr": {
+      "mean": 48.00075786279227,
+      "worst": 40.88125875181844
+     },
+     "full_psnr": {
+      "mean": 28.803490041840103,
+      "worst": 27.5518614114338
+     },
+     "periph_psnr": {
+      "mean": 28.098315521757847,
+      "worst": 27.04327738117591
+     },
+     "foveal_ssim": {
+      "mean": 0.9897002592495076,
+      "worst": 0.9685499542599253
+     },
+     "full_ssim": {
+      "mean": 0.8947805999999998,
+      "worst": 0.868146
+     },
+     "periph_ssim": {
+      "mean": 0.8780667234584156,
+      "worst": 0.8521794842507578
+     },
+     "foveal_psnr_of_mean_mse": 46.56613341735672,
+     "disc_area_frac_mean": 0.1520101273148148,
+     "kbps_target": 2500
+    }
+   ],
+   "glance": null,
+   "reached": false,
+   "percent_saved": null
+  },
+  {
+   "experiment": "A",
+   "clip": "call-plants.mp4",
+   "res": 360,
+   "frames": 90,
+   "fovea_deg": 5.0,
+   "seed": 1,
+   "start_s": 0.0,
+   "synthetic_gaze": true,
+   "baseline_target_kbps": 500,
+   "baseline": {
+    "bytes": 179630,
+    "kbps": 479.0133333333333,
+    "frames_encoded": 90,
+    "frames_dropped": 0,
+    "keyframes": 2,
+    "max_frame_bytes": 12109,
+    "foveal_psnr": {
+     "mean": 40.49604101642803,
+     "worst": 32.71804364161304
+    },
+    "full_psnr": {
+     "mean": 40.205108886191525,
+     "worst": 36.3439112109232
+    },
+    "periph_psnr": {
+     "mean": 40.41415263360138,
+     "worst": 36.22370348929319
+    },
+    "foveal_ssim": {
+     "mean": 0.9778689433592127,
+     "worst": 0.9263279408178194
+    },
+    "full_ssim": {
+     "mean": 0.9792342777777776,
+     "worst": 0.959016
+    },
+    "periph_ssim": {
+     "mean": 0.9795350351422624,
+     "worst": 0.9564240682940945
+    },
+    "foveal_psnr_of_mean_mse": 39.01717755833014,
+    "disc_area_frac_mean": 0.15201075424382718,
+    "kbps_target": 500
+   },
+   "goal_foveal_psnr": 39.99604101642803,
+   "tol_db": 0.5,
+   "probes": [
+    {
+     "bytes": 182714,
+     "kbps": 487.2373333333333,
+     "frames_encoded": 90,
+     "frames_dropped": 0,
+     "keyframes": 2,
+     "max_frame_bytes": 12251,
+     "foveal_psnr": {
+      "mean": 40.503514060586554,
+      "worst": 33.23814909049643
+     },
+     "full_psnr": {
+      "mean": 26.41463493725745,
+      "worst": 24.861712819105627
+     },
+     "periph_psnr": {
+      "mean": 25.741553989180503,
+      "worst": 24.2693879716511
+     },
+     "foveal_ssim": {
+      "mean": 0.9770030447397369,
+      "worst": 0.9286436342937682
+     },
+     "full_ssim": {
+      "mean": 0.8273340555555557,
+      "worst": 0.766432
+     },
+     "periph_ssim": {
+      "mean": 0.8011606984029949,
+      "worst": 0.7389959143427558
+     },
+     "foveal_psnr_of_mean_mse": 39.080296309600094,
+     "disc_area_frac_mean": 0.15201075424382718,
+     "kbps_target": 500
+    },
+    {
+     "bytes": 101222,
+     "kbps": 269.9253333333333,
+     "frames_encoded": 90,
+     "frames_dropped": 0,
+     "keyframes": 2,
+     "max_frame_bytes": 5379,
+     "foveal_psnr": {
+      "mean": 36.90641200434636,
+      "worst": 30.085161158863794
+     },
+     "full_psnr": {
+      "mean": 26.227491825181378,
+      "worst": 24.760206345473858
+     },
+     "periph_psnr": {
+      "mean": 25.60463950069,
+      "worst": 24.14699617306436
+     },
+     "foveal_ssim": {
+      "mean": 0.9533735912277795,
+      "worst": 0.8550390372157319
+     },
+     "full_ssim": {
+      "mean": 0.8134561888888894,
+      "worst": 0.757581
+     },
+     "periph_ssim": {
+      "mean": 0.7890960415099574,
+      "worst": 0.7261339411135401
+     },
+     "foveal_psnr_of_mean_mse": 35.567253008561835,
+     "disc_area_frac_mean": 0.15201075424382718,
+     "kbps_target": 270.0
+    },
+    {
+     "bytes": 142678,
+     "kbps": 380.4746666666667,
+     "frames_encoded": 90,
+     "frames_dropped": 0,
+     "keyframes": 2,
+     "max_frame_bytes": 8691,
+     "foveal_psnr": {
+      "mean": 38.941888222951654,
+      "worst": 32.49620697854472
+     },
+     "full_psnr": {
+      "mean": 26.347980194993205,
+      "worst": 24.828086697004053
+     },
+     "periph_psnr": {
+      "mean": 25.691524884327706,
+      "worst": 24.230663379470727
+     },
+     "foveal_ssim": {
+      "mean": 0.9690185462585293,
+      "worst": 0.9143439863381311
+     },
+     "full_ssim": {
+      "mean": 0.8225831888888889,
+      "worst": 0.763984
+     },
+     "periph_ssim": {
+      "mean": 0.7970021053986156,
+      "worst": 0.7359767058932974
+     },
+     "foveal_psnr_of_mean_mse": 37.62508547140351,
+     "disc_area_frac_mean": 0.15201075424382718,
+     "kbps_target": 385.0
+    },
+    {
+     "bytes": 162361,
+     "kbps": 432.9626666666667,
+     "frames_encoded": 90,
+     "frames_dropped": 0,
+     "keyframes": 2,
+     "max_frame_bytes": 9966,
+     "foveal_psnr": {
+      "mean": 39.68246600687874,
+      "worst": 33.246949386960594
+     },
+     "full_psnr": {
+      "mean": 26.386247399331932,
+      "worst": 24.827274741905818
+     },
+     "periph_psnr": {
+      "mean": 25.719933302884122,
+      "worst": 24.22729398022765
+     },
+     "foveal_ssim": {
+      "mean": 0.9736199784158536,
+      "worst": 0.9263329520505243
+     },
+     "full_ssim": {
+      "mean": 0.8250945444444445,
+      "worst": 0.765514
+     },
+     "periph_ssim": {
+      "mean": 0.79912495395337,
+      "worst": 0.7383886011627283
+     },
+     "foveal_psnr_of_mean_mse": 38.407623371374235,
+     "disc_area_frac_mean": 0.15201075424382718,
+     "kbps_target": 442.5
+    },
+    {
+     "bytes": 173006,
+     "kbps": 461.34933333333333,
+     "frames_encoded": 90,
+     "frames_dropped": 0,
+     "keyframes": 2,
+     "max_frame_bytes": 11365,
+     "foveal_psnr": {
+      "mean": 40.11303994281739,
+      "worst": 33.53840932583641
+     },
+     "full_psnr": {
+      "mean": 26.403520833022426,
+      "worst": 24.851903792193678
+     },
+     "periph_psnr": {
+      "mean": 25.733501062255684,
+      "worst": 24.253687240465457
+     },
+     "foveal_ssim": {
+      "mean": 0.9755375043628128,
+      "worst": 0.9313477570270781
+     },
+     "full_ssim": {
+      "mean": 0.8265696111111113,
+      "worst": 0.766798
+     },
+     "periph_ssim": {
+      "mean": 0.8005174575941122,
+      "worst": 0.7395649892855225
+     },
+     "foveal_psnr_of_mean_mse": 38.77308381938493,
+     "disc_area_frac_mean": 0.15201075424382718,
+     "kbps_target": 471.25
+    },
+    {
+     "bytes": 167581,
+     "kbps": 446.8826666666667,
+     "frames_encoded": 90,
+     "frames_dropped": 0,
+     "keyframes": 2,
+     "max_frame_bytes": 10856,
+     "foveal_psnr": {
+      "mean": 39.95184920043486,
+      "worst": 33.371828004579996
+     },
+     "full_psnr": {
+      "mean": 26.3956108314753,
+      "worst": 24.857214264815802
+     },
+     "periph_psnr": {
+      "mean": 25.72716570235179,
+      "worst": 24.249665112929716
+     },
+     "foveal_ssim": {
+      "mean": 0.9746919113442288,
+      "worst": 0.9290020004879236
+     },
+     "full_ssim": {
+      "mean": 0.8258192333333333,
+      "worst": 0.765779
+     },
+     "periph_ssim": {
+      "mean": 0.7997887502296532,
+      "worst": 0.7384931939881775
+     },
+     "foveal_psnr_of_mean_mse": 38.619657910207145,
+     "disc_area_frac_mean": 0.15201075424382718,
+     "kbps_target": 456.875
+    },
+    {
+     "bytes": 170616,
+     "kbps": 454.976,
+     "frames_encoded": 90,
+     "frames_dropped": 0,
+     "keyframes": 2,
+     "max_frame_bytes": 11324,
+     "foveal_psnr": {
+      "mean": 40.046682288556966,
+      "worst": 33.03212098228057
+     },
+     "full_psnr": {
+      "mean": 26.397415564046707,
+      "worst": 24.855375289353884
+     },
+     "periph_psnr": {
+      "mean": 25.728767581419838,
+      "worst": 24.229610161369518
+     },
+     "foveal_ssim": {
+      "mean": 0.975052742202404,
+      "worst": 0.9257209335104223
+     },
+     "full_ssim": {
+      "mean": 0.8260516222222224,
+      "worst": 0.766487
+     },
+     "periph_ssim": {
+      "mean": 0.8000014842634992,
+      "worst": 0.7391499919458371
+     },
+     "foveal_psnr_of_mean_mse": 38.65003431722758,
+     "disc_area_frac_mean": 0.15201075424382718,
+     "kbps_target": 464.0625
+    }
+   ],
+   "glance": {
+    "bytes": 170616,
+    "kbps": 454.976,
+    "frames_encoded": 90,
+    "frames_dropped": 0,
+    "keyframes": 2,
+    "max_frame_bytes": 11324,
+    "foveal_psnr": {
+     "mean": 40.046682288556966,
+     "worst": 33.03212098228057
+    },
+    "full_psnr": {
+     "mean": 26.397415564046707,
+     "worst": 24.855375289353884
+    },
+    "periph_psnr": {
+     "mean": 25.728767581419838,
+     "worst": 24.229610161369518
+    },
+    "foveal_ssim": {
+     "mean": 0.975052742202404,
+     "worst": 0.9257209335104223
+    },
+    "full_ssim": {
+     "mean": 0.8260516222222224,
+     "worst": 0.766487
+    },
+    "periph_ssim": {
+     "mean": 0.8000014842634992,
+     "worst": 0.7391499919458371
+    },
+    "foveal_psnr_of_mean_mse": 38.65003431722758,
+    "disc_area_frac_mean": 0.15201075424382718,
+    "kbps_target": 464.0625
+   },
+   "reached": true,
+   "percent_saved": 5.018092746200519
+  },
+  {
+   "experiment": "A",
+   "clip": "call-plants.mp4",
+   "res": 720,
+   "frames": 90,
+   "fovea_deg": 5.0,
+   "seed": 1,
+   "start_s": 0.0,
+   "synthetic_gaze": true,
+   "baseline_target_kbps": 2500,
+   "baseline": {
+    "bytes": 897177,
+    "kbps": 2392.472,
+    "frames_encoded": 90,
+    "frames_dropped": 0,
+    "keyframes": 2,
+    "max_frame_bytes": 50496,
+    "foveal_psnr": {
+     "mean": 45.85529517436548,
+     "worst": 38.32853370078538
+    },
+    "full_psnr": {
+     "mean": 45.92970752817535,
+     "worst": 39.71720890413055
+    },
+    "periph_psnr": {
+     "mean": 46.15587938127065,
+     "worst": 39.613005965966636
+    },
+    "foveal_ssim": {
+     "mean": 0.9895377464341741,
+     "worst": 0.963098030127462
+    },
+    "full_ssim": {
+     "mean": 0.9908821777777775,
+     "worst": 0.977568
+    },
+    "periph_ssim": {
+     "mean": 0.991149355895708,
+     "worst": 0.977145542143146
+    },
+    "foveal_psnr_of_mean_mse": 44.47776823689607,
+    "disc_area_frac_mean": 0.1520101273148148,
+    "kbps_target": 2500
+   },
+   "goal_foveal_psnr": 45.35529517436548,
+   "tol_db": 0.5,
+   "probes": [
+    {
+     "bytes": 899899,
+     "kbps": 2399.7306666666664,
+     "frames_encoded": 90,
+     "frames_dropped": 0,
+     "keyframes": 2,
+     "max_frame_bytes": 49418,
+     "foveal_psnr": {
+      "mean": 45.95764260931839,
+      "worst": 38.08029786353506
+     },
+     "full_psnr": {
+      "mean": 29.313663833709533,
+      "worst": 27.77290527740153
+     },
+     "periph_psnr": {
+      "mean": 28.621642982083536,
+      "worst": 27.1887806456777
+     },
+     "foveal_ssim": {
+      "mean": 0.9891773752326496,
+      "worst": 0.9591823870220163
+     },
+     "full_ssim": {
+      "mean": 0.8812744666666666,
+      "worst": 0.829505
+     },
+     "periph_ssim": {
+      "mean": 0.8624671442950743,
+      "worst": 0.8089857400166938
+     },
+     "foveal_psnr_of_mean_mse": 44.36330484571923,
+     "disc_area_frac_mean": 0.1520101273148148,
+     "kbps_target": 2500
+    },
+    {
+     "bytes": 460219,
+     "kbps": 1227.2506666666668,
+     "frames_encoded": 90,
+     "frames_dropped": 0,
+     "keyframes": 2,
+     "max_frame_bytes": 25934,
+     "foveal_psnr": {
+      "mean": 42.76631106703765,
+      "worst": 35.84640249279507
+     },
+     "full_psnr": {
+      "mean": 29.21061882497325,
+      "worst": 27.741821487533777
+     },
+     "periph_psnr": {
+      "mean": 28.54407510242266,
+      "worst": 27.111666828383832
+     },
+     "foveal_ssim": {
+      "mean": 0.9815761435657497,
+      "worst": 0.9437009209001647
+     },
+     "full_ssim": {
+      "mean": 0.8764795000000002,
+      "worst": 0.827207
+     },
+     "periph_ssim": {
+      "mean": 0.8581962606285242,
+      "worst": 0.8049442604990555
+     },
+     "foveal_psnr_of_mean_mse": 41.32170193444374,
+     "disc_area_frac_mean": 0.1520101273148148,
+     "kbps_target": 1270.0
+    },
+    {
+     "bytes": 681399,
+     "kbps": 1817.064,
+     "frames_encoded": 90,
+     "frames_dropped": 0,
+     "keyframes": 2,
+     "max_frame_bytes": 39319,
+     "foveal_psnr": {
+      "mean": 44.738161918256715,
+      "worst": 37.74571491467618
+     },
+     "full_psnr": {
+      "mean": 29.28110721161255,
+      "worst": 27.764115505678134
+     },
+     "periph_psnr": {
+      "mean": 28.596692685509858,
+      "worst": 27.177555874185828
+     },
+     "foveal_ssim": {
+      "mean": 0.9868132351771294,
+      "worst": 0.9576773312191252
+     },
+     "full_ssim": {
+      "mean": 0.8797183999999998,
+      "worst": 0.829029
+     },
+     "periph_ssim": {
+      "mean": 0.8610619234490511,
+      "worst": 0.8085572551948337
+     },
+     "foveal_psnr_of_mean_mse": 43.2266354430071,
+     "disc_area_frac_mean": 0.1520101273148148,
+     "kbps_target": 1885.0
+    },
+    {
+     "bytes": 792222,
+     "kbps": 2112.592,
+     "frames_encoded": 90,
+     "frames_dropped": 0,
+     "keyframes": 2,
+     "max_frame_bytes": 43106,
+     "foveal_psnr": {
+      "mean": 45.40885233031093,
+      "worst": 37.94828329748554
+     },
+     "full_psnr": {
+      "mean": 29.298314243278192,
+      "worst": 27.770906039314838
+     },
+     "periph_psnr": {
+      "mean": 28.60961104898095,
+      "worst": 27.178801639309548
+     },
+     "foveal_ssim": {
+      "mean": 0.9880996231424035,
+      "worst": 0.9584204915533326
+     },
+     "full_ssim": {
+      "mean": 0.8805810888888886,
+      "worst": 0.829223
+     },
+     "periph_ssim": {
+      "mean": 0.861844289784132,
+      "worst": 0.8087304485349032
+     },
+     "foveal_psnr_of_mean_mse": 43.83114745911528,
+     "disc_area_frac_mean": 0.1520101273148148,
+     "kbps_target": 2192.5
+    },
+    {
+     "bytes": 736579,
+     "kbps": 1964.2106666666668,
+     "frames_encoded": 90,
+     "frames_dropped": 0,
+     "keyframes": 2,
+     "max_frame_bytes": 41935,
+     "foveal_psnr": {
+      "mean": 45.080802448299536,
+      "worst": 37.82081093246364
+     },
+     "full_psnr": {
+      "mean": 29.290194594845822,
+      "worst": 27.767709171434728
+     },
+     "periph_psnr": {
+      "mean": 28.603371471169115,
+      "worst": 27.17672556258421
+     },
+     "foveal_ssim": {
+      "mean": 0.9875129371081446,
+      "worst": 0.9578584375190585
+     },
+     "full_ssim": {
+      "mean": 0.8800952666666666,
+      "worst": 0.829135
+     },
+     "periph_ssim": {
+      "mean": 0.861377546180591,
+      "worst": 0.8086674691385142
+     },
+     "foveal_psnr_of_mean_mse": 43.548232740972026,
+     "disc_area_frac_mean": 0.1520101273148148,
+     "kbps_target": 2038.75
+    },
+    {
+     "bytes": 763386,
+     "kbps": 2035.696,
+     "frames_encoded": 90,
+     "frames_dropped": 0,
+     "keyframes": 2,
+     "max_frame_bytes": 44325,
+     "foveal_psnr": {
+      "mean": 45.20662258980878,
+      "worst": 37.77060291871313
+     },
+     "full_psnr": {
+      "mean": 29.294474947451675,
+      "worst": 27.766910322022184
+     },
+     "periph_psnr": {
+      "mean": 28.6069442007798,
+      "worst": 27.179632347961476
+     },
+     "foveal_ssim": {
+      "mean": 0.9877703379489832,
+      "worst": 0.9583830212843812
+     },
+     "full_ssim": {
+      "mean": 0.8803485777777779,
+      "worst": 0.829028
+     },
+     "periph_ssim": {
+      "mean": 0.8616310744482528,
+      "worst": 0.8085201423362475
+     },
+     "foveal_psnr_of_mean_mse": 43.65907848254014,
+     "disc_area_frac_mean": 0.1520101273148148,
+     "kbps_target": 2115.625
+    },
+    {
+     "bytes": 776824,
+     "kbps": 2071.5306666666665,
+     "frames_encoded": 90,
+     "frames_dropped": 0,
+     "keyframes": 2,
+     "max_frame_bytes": 42118,
+     "foveal_psnr": {
+      "mean": 45.31164530400829,
+      "worst": 37.923002584280496
+     },
+     "full_psnr": {
+      "mean": 29.296426378362785,
+      "worst": 27.77130581331236
+     },
+     "periph_psnr": {
+      "mean": 28.608221593513598,
+      "worst": 27.178801639309548
+     },
+     "foveal_ssim": {
+      "mean": 0.9879648359096069,
+      "worst": 0.958532902360188
+     },
+     "full_ssim": {
+      "mean": 0.8804889555555557,
+      "worst": 0.829375
+     },
+     "periph_ssim": {
+      "mean": 0.8617603789792413,
+      "worst": 0.8089058911391294
+     },
+     "foveal_psnr_of_mean_mse": 43.75738932414242,
+     "disc_area_frac_mean": 0.1520101273148148,
+     "kbps_target": 2154.0625
+    }
+   ],
+   "glance": {
+    "bytes": 792222,
+    "kbps": 2112.592,
+    "frames_encoded": 90,
+    "frames_dropped": 0,
+    "keyframes": 2,
+    "max_frame_bytes": 43106,
+    "foveal_psnr": {
+     "mean": 45.40885233031093,
+     "worst": 37.94828329748554
+    },
+    "full_psnr": {
+     "mean": 29.298314243278192,
+     "worst": 27.770906039314838
+    },
+    "periph_psnr": {
+     "mean": 28.60961104898095,
+     "worst": 27.178801639309548
+    },
+    "foveal_ssim": {
+     "mean": 0.9880996231424035,
+     "worst": 0.9584204915533326
+    },
+    "full_ssim": {
+     "mean": 0.8805810888888886,
+     "worst": 0.829223
+    },
+    "periph_ssim": {
+     "mean": 0.861844289784132,
+     "worst": 0.8087304485349032
+    },
+    "foveal_psnr_of_mean_mse": 43.83114745911528,
+    "disc_area_frac_mean": 0.1520101273148148,
+    "kbps_target": 2192.5
+   },
+   "reached": true,
+   "percent_saved": 11.69836052417751
+  },
+  {
+   "experiment": "A",
+   "clip": "call-teacher.mp4",
+   "res": 360,
+   "frames": 90,
+   "fovea_deg": 5.0,
+   "seed": 1,
+   "start_s": 0.0,
+   "synthetic_gaze": true,
+   "baseline_target_kbps": 500,
+   "baseline": {
+    "bytes": 179974,
+    "kbps": 479.9306666666667,
+    "frames_encoded": 90,
+    "frames_dropped": 0,
+    "keyframes": 2,
+    "max_frame_bytes": 10041,
+    "foveal_psnr": {
+     "mean": 42.77829338975397,
+     "worst": 37.97551471294978
+    },
+    "full_psnr": {
+     "mean": 43.31265151451529,
+     "worst": 39.1600335765849
+    },
+    "periph_psnr": {
+     "mean": 43.61325210030973,
+     "worst": 38.940258771605365
+    },
+    "foveal_ssim": {
+     "mean": 0.9871426432660518,
+     "worst": 0.9724041947809122
+    },
+    "full_ssim": {
+     "mean": 0.9891934888888895,
+     "worst": 0.977705
+    },
+    "periph_ssim": {
+     "mean": 0.9895999652966806,
+     "worst": 0.9754585794688126
+    },
+    "foveal_psnr_of_mean_mse": 41.99568839920164,
+    "disc_area_frac_mean": 0.15201075424382718,
+    "kbps_target": 500
+   },
+   "goal_foveal_psnr": 42.27829338975397,
+   "tol_db": 0.5,
+   "probes": [
+    {
+     "bytes": 184830,
+     "kbps": 492.88,
+     "frames_encoded": 90,
+     "frames_dropped": 0,
+     "keyframes": 2,
+     "max_frame_bytes": 12799,
+     "foveal_psnr": {
+      "mean": 42.53473273845635,
+      "worst": 35.781856200423
+     },
+     "full_psnr": {
+      "mean": 28.01441883959727,
+      "worst": 25.40194916110341
+     },
+     "periph_psnr": {
+      "mean": 27.341033625823865,
+      "worst": 24.647672545699777
+     },
+     "foveal_ssim": {
+      "mean": 0.9851431881428893,
+      "worst": 0.9648871473863916
+     },
+     "full_ssim": {
+      "mean": 0.8808462777777781,
+      "worst": 0.808377
+     },
+     "periph_ssim": {
+      "mean": 0.8626295840427686,
+      "worst": 0.7730210335364436
+     },
+     "foveal_psnr_of_mean_mse": 41.20021276245239,
+     "disc_area_frac_mean": 0.15201075424382718,
+     "kbps_target": 500
+    },
+    {
+     "bytes": 101327,
+     "kbps": 270.20533333333333,
+     "frames_encoded": 90,
+     "frames_dropped": 0,
+     "keyframes": 2,
+     "max_frame_bytes": 5970,
+     "foveal_psnr": {
+      "mean": 39.046854756290195,
+      "worst": 33.84214640200385
+     },
+     "full_psnr": {
+      "mean": 27.84809716074985,
+      "worst": 25.29756513249124
+     },
+     "periph_psnr": {
+      "mean": 27.214016306514157,
+      "worst": 24.55248655916492
+     },
+     "foveal_ssim": {
+      "mean": 0.9737218632721064,
+      "worst": 0.9475494930875575
+     },
+     "full_ssim": {
+      "mean": 0.8730558555555554,
+      "worst": 0.799496
+     },
+     "periph_ssim": {
+      "mean": 0.8554936736889396,
+      "worst": 0.7636331364249499
+     },
+     "foveal_psnr_of_mean_mse": 38.09157434378422,
+     "disc_area_frac_mean": 0.15201075424382718,
+     "kbps_target": 270.0
+    },
+    {
+     "bytes": 142103,
+     "kbps": 378.9413333333333,
+     "frames_encoded": 90,
+     "frames_dropped": 0,
+     "keyframes": 2,
+     "max_frame_bytes": 8976,
+     "foveal_psnr": {
+      "mean": 41.07702937002634,
+      "worst": 35.16459051654812
+     },
+     "full_psnr": {
+      "mean": 27.962741916139894,
+      "worst": 25.356774567910833
+     },
+     "periph_psnr": {
+      "mean": 27.301256546136997,
+      "worst": 24.606590017009026
+     },
+     "foveal_ssim": {
+      "mean": 0.9813843948037582,
+      "worst": 0.9621714564527934
+     },
+     "full_ssim": {
+      "mean": 0.8781101333333334,
+      "worst": 0.803966
+     },
+     "periph_ssim": {
+      "mean": 0.8600818503347245,
+      "worst": 0.7682806456114237
+     },
+     "foveal_psnr_of_mean_mse": 40.0090114944005,
+     "disc_area_frac_mean": 0.15201075424382718,
+     "kbps_target": 385.0
+    },
+    {
+     "bytes": 164109,
+     "kbps": 437.624,
+     "frames_encoded": 90,
+     "frames_dropped": 0,
+     "keyframes": 2,
+     "max_frame_bytes": 11224,
+     "foveal_psnr": {
+      "mean": 41.83422889252549,
+      "worst": 35.50650693518453
+     },
+     "full_psnr": {
+      "mean": 27.983774621682183,
+      "worst": 25.364347672370343
+     },
+     "periph_psnr": {
+      "mean": 27.31578880144506,
+      "worst": 24.612796687913978
+     },
+     "foveal_ssim": {
+      "mean": 0.983357087654923,
+      "worst": 0.9642262015125643
+     },
+     "full_ssim": {
+      "mean": 0.8795362777777777,
+      "worst": 0.805023
+     },
+     "periph_ssim": {
+      "mean": 0.8614061191984792,
+      "worst": 0.7694535373738314
+     },
+     "foveal_psnr_of_mean_mse": 40.617648006472116,
+     "disc_area_frac_mean": 0.15201075424382718,
+     "kbps_target": 442.5
+    },
+    {
+     "bytes": 174311,
+     "kbps": 464.8293333333333,
+     "frames_encoded": 90,
+     "frames_dropped": 0,
+     "keyframes": 2,
+     "max_frame_bytes": 12032,
+     "foveal_psnr": {
+      "mean": 42.18682535105262,
+      "worst": 35.73473517954486
+     },
+     "full_psnr": {
+      "mean": 27.997638878058407,
+      "worst": 25.375847294666865
+     },
+     "periph_psnr": {
+      "mean": 27.326301452000852,
+      "worst": 24.62339148854792
+     },
+     "foveal_ssim": {
+      "mean": 0.9842546577793966,
+      "worst": 0.9650837177784403
+     },
+     "full_ssim": {
+      "mean": 0.8802100222222222,
+      "worst": 0.805781
+     },
+     "periph_ssim": {
+      "mean": 0.8620400951563391,
+      "worst": 0.7703025443043863
+     },
+     "foveal_psnr_of_mean_mse": 40.939697710540834,
+     "disc_area_frac_mean": 0.15201075424382718,
+     "kbps_target": 471.25
+    },
+    {
+     "bytes": 179008,
+     "kbps": 477.3546666666667,
+     "frames_encoded": 90,
+     "frames_dropped": 0,
+     "keyframes": 2,
+     "max_frame_bytes": 12592,
+     "foveal_psnr": {
+      "mean": 42.353661237159,
+      "worst": 35.64199973825525
+     },
+     "full_psnr": {
+      "mean": 28.008334695202635,
+      "worst": 25.406817284125054
+     },
+     "periph_psnr": {
+      "mean": 27.336044737423965,
+      "worst": 24.652777252491404
+     },
+     "foveal_ssim": {
+      "mean": 0.9846437977581474,
+      "worst": 0.9649631617467674
+     },
+     "full_ssim": {
+      "mean": 0.880633211111111,
+      "worst": 0.808362
+     },
+     "periph_ssim": {
+      "mean": 0.8624717651695396,
+      "worst": 0.7730162705242105
+     },
+     "foveal_psnr_of_mean_mse": 41.05882544948958,
+     "disc_area_frac_mean": 0.15201075424382718,
+     "kbps_target": 485.625
+    },
+    {
+     "bytes": 178545,
+     "kbps": 476.12,
+     "frames_encoded": 90,
+     "frames_dropped": 0,
+     "keyframes": 2,
+     "max_frame_bytes": 12380,
+     "foveal_psnr": {
+      "mean": 42.3745666237329,
+      "worst": 35.67269205553202
+     },
+     "full_psnr": {
+      "mean": 28.011463503114438,
+      "worst": 25.39616088246564
+     },
+     "periph_psnr": {
+      "mean": 27.338130524878625,
+      "worst": 24.642342214400813
+     },
+     "foveal_ssim": {
+      "mean": 0.9849519401332772,
+      "worst": 0.9646528067655111
+     },
+     "full_ssim": {
+      "mean": 0.8806766666666668,
+      "worst": 0.807926
+     },
+     "periph_ssim": {
+      "mean": 0.8624688740589556,
+      "worst": 0.7725756918926463
+     },
+     "foveal_psnr_of_mean_mse": 41.15217916424755,
+     "disc_area_frac_mean": 0.15201075424382718,
+     "kbps_target": 478.4375
+    }
+   ],
+   "glance": {
+    "bytes": 178545,
+    "kbps": 476.12,
+    "frames_encoded": 90,
+    "frames_dropped": 0,
+    "keyframes": 2,
+    "max_frame_bytes": 12380,
+    "foveal_psnr": {
+     "mean": 42.3745666237329,
+     "worst": 35.67269205553202
+    },
+    "full_psnr": {
+     "mean": 28.011463503114438,
+     "worst": 25.39616088246564
+    },
+    "periph_psnr": {
+     "mean": 27.338130524878625,
+     "worst": 24.642342214400813
+    },
+    "foveal_ssim": {
+     "mean": 0.9849519401332772,
+     "worst": 0.9646528067655111
+    },
+    "full_ssim": {
+     "mean": 0.8806766666666668,
+     "worst": 0.807926
+    },
+    "periph_ssim": {
+     "mean": 0.8624688740589556,
+     "worst": 0.7725756918926463
+    },
+    "foveal_psnr_of_mean_mse": 41.15217916424755,
+    "disc_area_frac_mean": 0.15201075424382718,
+    "kbps_target": 478.4375
+   },
+   "reached": true,
+   "percent_saved": 0.7940035782946442
+  },
+  {
+   "experiment": "A",
+   "clip": "call-teacher.mp4",
+   "res": 720,
+   "frames": 90,
+   "fovea_deg": 5.0,
+   "seed": 1,
+   "start_s": 0.0,
+   "synthetic_gaze": true,
+   "baseline_target_kbps": 2500,
+   "baseline": {
+    "bytes": 884268,
+    "kbps": 2358.048,
+    "frames_encoded": 90,
+    "frames_dropped": 0,
+    "keyframes": 2,
+    "max_frame_bytes": 53113,
+    "foveal_psnr": {
+     "mean": 47.055859792806054,
+     "worst": 40.307730666298916
+    },
+    "full_psnr": {
+     "mean": 47.473090075264864,
+     "worst": 42.495992754735
+    },
+    "periph_psnr": {
+     "mean": 47.74051160080882,
+     "worst": 42.6451847840882
+    },
+    "foveal_ssim": {
+     "mean": 0.9906820165907256,
+     "worst": 0.9699675794352628
+    },
+    "full_ssim": {
+     "mean": 0.992599688888889,
+     "worst": 0.985282
+    },
+    "periph_ssim": {
+     "mean": 0.9929805505245535,
+     "worst": 0.9863128064465699
+    },
+    "foveal_psnr_of_mean_mse": 45.89782951595186,
+    "disc_area_frac_mean": 0.1520101273148148,
+    "kbps_target": 2500
+   },
+   "goal_foveal_psnr": 46.555859792806054,
+   "tol_db": 0.5,
+   "probes": [
+    {
+     "bytes": 896465,
+     "kbps": 2390.5733333333333,
+     "frames_encoded": 90,
+     "frames_dropped": 0,
+     "keyframes": 2,
+     "max_frame_bytes": 47471,
+     "foveal_psnr": {
+      "mean": 47.16117923326975,
+      "worst": 39.10334831248269
+     },
+     "full_psnr": {
+      "mean": 31.048529187881545,
+      "worst": 28.52942686004116
+     },
+     "periph_psnr": {
+      "mean": 30.365045664486832,
+      "worst": 27.77486883075495
+     },
+     "foveal_ssim": {
+      "mean": 0.9900565222953287,
+      "worst": 0.9616117094590473
+     },
+     "full_ssim": {
+      "mean": 0.9165002000000001,
+      "worst": 0.871721
+     },
+     "periph_ssim": {
+      "mean": 0.9037395773711062,
+      "worst": 0.8479962833097766
+     },
+     "foveal_psnr_of_mean_mse": 45.57493043068387,
+     "disc_area_frac_mean": 0.1520101273148148,
+     "kbps_target": 2500
+    },
+    {
+     "bytes": 460017,
+     "kbps": 1226.712,
+     "frames_encoded": 90,
+     "frames_dropped": 0,
+     "keyframes": 2,
+     "max_frame_bytes": 27507,
+     "foveal_psnr": {
+      "mean": 44.38281174406578,
+      "worst": 38.10783664122063
+     },
+     "full_psnr": {
+      "mean": 30.95333420811484,
+      "worst": 28.44037393562097
+     },
+     "periph_psnr": {
+      "mean": 30.294903327156305,
+      "worst": 27.692287395073837
+     },
+     "foveal_ssim": {
+      "mean": 0.9845154363925065,
+      "worst": 0.9581644447154967
+     },
+     "full_ssim": {
+      "mean": 0.9134000444444443,
+      "worst": 0.865764
+     },
+     "periph_ssim": {
+      "mean": 0.9010967879378847,
+      "worst": 0.8415381226890191
+     },
+     "foveal_psnr_of_mean_mse": 43.056700767428524,
+     "disc_area_frac_mean": 0.1520101273148148,
+     "kbps_target": 1270.0
+    },
+    {
+     "bytes": 681468,
+     "kbps": 1817.248,
+     "frames_encoded": 90,
+     "frames_dropped": 0,
+     "keyframes": 2,
+     "max_frame_bytes": 38445,
+     "foveal_psnr": {
+      "mean": 46.052169270703025,
+      "worst": 38.592470480586634
+     },
+     "full_psnr": {
+      "mean": 31.015677613423385,
+      "worst": 28.51422012230195
+     },
+     "periph_psnr": {
+      "mean": 30.34100558360839,
+      "worst": 27.7601252049879
+     },
+     "foveal_ssim": {
+      "mean": 0.9879928347254874,
+      "worst": 0.9601128987009817
+     },
+     "full_ssim": {
+      "mean": 0.9153992111111109,
+      "worst": 0.870669
+     },
+     "periph_ssim": {
+      "mean": 0.9028189730174151,
+      "worst": 0.8468496740402728
+     },
+     "foveal_psnr_of_mean_mse": 44.53760117897556,
+     "disc_area_frac_mean": 0.1520101273148148,
+     "kbps_target": 1885.0
+    },
+    {
+     "bytes": 789323,
+     "kbps": 2104.8613333333333,
+     "frames_encoded": 90,
+     "frames_dropped": 0,
+     "keyframes": 2,
+     "max_frame_bytes": 41779,
+     "foveal_psnr": {
+      "mean": 46.633096787281204,
+      "worst": 38.97035608948063
+     },
+     "full_psnr": {
+      "mean": 31.035062173368583,
+      "worst": 28.52229207148224
+     },
+     "periph_psnr": {
+      "mean": 30.35556752277591,
+      "worst": 27.768204220495342
+     },
+     "foveal_ssim": {
+      "mean": 0.9890931676510826,
+      "worst": 0.9610871256937246
+     },
+     "full_ssim": {
+      "mean": 0.916037,
+      "worst": 0.871153
+     },
+     "periph_ssim": {
+      "mean": 0.9033681062114468,
+      "worst": 0.8473688034707023
+     },
+     "foveal_psnr_of_mean_mse": 45.070793049761384,
+     "disc_area_frac_mean": 0.1520101273148148,
+     "kbps_target": 2192.5
+    },
+    {
+     "bytes": 735657,
+     "kbps": 1961.752,
+     "frames_encoded": 90,
+     "frames_dropped": 0,
+     "keyframes": 2,
+     "max_frame_bytes": 38922,
+     "foveal_psnr": {
+      "mean": 46.38053857627834,
+      "worst": 38.84070631783695
+     },
+     "full_psnr": {
+      "mean": 31.02619327791829,
+      "worst": 28.517067332731095
+     },
+     "periph_psnr": {
+      "mean": 30.3484902894326,
+      "worst": 27.76297490641497
+     },
+     "foveal_ssim": {
+      "mean": 0.988689316001881,
+      "worst": 0.9612682319936571
+     },
+     "full_ssim": {
+      "mean": 0.9157545222222221,
+      "worst": 0.870761
+     },
+     "periph_ssim": {
+      "mean": 0.9031094967094823,
+      "worst": 0.8469687404233988
+     },
+     "foveal_psnr_of_mean_mse": 44.85246553881829,
+     "disc_area_frac_mean": 0.1520101273148148,
+     "kbps_target": 2038.75
+    },
+    {
+     "bytes": 761142,
+     "kbps": 2029.712,
+     "frames_encoded": 90,
+     "frames_dropped": 0,
+     "keyframes": 2,
+     "max_frame_bytes": 39606,
+     "foveal_psnr": {
+      "mean": 46.504336078608496,
+      "worst": 38.80888972997506
+     },
+     "full_psnr": {
+      "mean": 31.030373753898687,
+      "worst": 28.518966510554748
+     },
+     "periph_psnr": {
+      "mean": 30.351675155983983,
+      "worst": 27.764875746720634
+     },
+     "foveal_ssim": {
+      "mean": 0.9889343526999205,
+      "worst": 0.9611058608282002
+     },
+     "full_ssim": {
+      "mean": 0.9158723444444448,
+      "worst": 0.870991
+     },
+     "periph_ssim": {
+      "mean": 0.9032027972679347,
+      "worst": 0.8472092545173134
+     },
+     "foveal_psnr_of_mean_mse": 44.971482567099166,
+     "disc_area_frac_mean": 0.1520101273148148,
+     "kbps_target": 2115.625
+    },
+    {
+     "bytes": 775284,
+     "kbps": 2067.424,
+     "frames_encoded": 90,
+     "frames_dropped": 0,
+     "keyframes": 2,
+     "max_frame_bytes": 39718,
+     "foveal_psnr": {
+      "mean": 46.59419867175998,
+      "worst": 38.937578991868264
+     },
+     "full_psnr": {
+      "mean": 31.031844190042197,
+      "worst": 28.518966510554748
+     },
+     "periph_psnr": {
+      "mean": 30.35249334628331,
+      "worst": 27.764875746720634
+     },
+     "foveal_ssim": {
+      "mean": 0.9890660743149662,
+      "worst": 0.9608185887662377
+     },
+     "full_ssim": {
+      "mean": 0.9159282444444442,
+      "worst": 0.871107
+     },
+     "periph_ssim": {
+      "mean": 0.9032449292046417,
+      "worst": 0.8473259395727769
+     },
+     "foveal_psnr_of_mean_mse": 45.04998971973773,
+     "disc_area_frac_mean": 0.1520101273148148,
+     "kbps_target": 2154.0625
+    }
+   ],
+   "glance": {
+    "bytes": 775284,
+    "kbps": 2067.424,
+    "frames_encoded": 90,
+    "frames_dropped": 0,
+    "keyframes": 2,
+    "max_frame_bytes": 39718,
+    "foveal_psnr": {
+     "mean": 46.59419867175998,
+     "worst": 38.937578991868264
+    },
+    "full_psnr": {
+     "mean": 31.031844190042197,
+     "worst": 28.518966510554748
+    },
+    "periph_psnr": {
+     "mean": 30.35249334628331,
+     "worst": 27.764875746720634
+    },
+    "foveal_ssim": {
+     "mean": 0.9890660743149662,
+     "worst": 0.9608185887662377
+    },
+    "full_ssim": {
+     "mean": 0.9159282444444442,
+     "worst": 0.871107
+    },
+    "periph_ssim": {
+     "mean": 0.9032449292046417,
+     "worst": 0.8473259395727769
+    },
+    "foveal_psnr_of_mean_mse": 45.04998971973773,
+    "disc_area_frac_mean": 0.1520101273148148,
+    "kbps_target": 2154.0625
+   },
+   "reached": true,
+   "percent_saved": 12.324770318500722
+  },
+  {
+   "experiment": "A",
+   "clip": "riverbed_1080p25.y4m",
+   "res": 720,
+   "frames": 90,
+   "fovea_deg": 5.0,
+   "seed": 1,
+   "start_s": 0.0,
+   "synthetic_gaze": true,
+   "baseline_target_kbps": 2500,
+   "baseline": {
+    "bytes": 1029846,
+    "kbps": 2746.256,
+    "frames_encoded": 69,
+    "frames_dropped": 21,
+    "keyframes": 2,
+    "max_frame_bytes": 77776,
+    "foveal_psnr": {
+     "mean": 28.524220018759046,
+     "worst": 16.49320657177517
+    },
+    "full_psnr": {
+     "mean": 28.78199244405794,
+     "worst": 19.409007709210453
+    },
+    "periph_psnr": {
+     "mean": 28.870313969650788,
+     "worst": 19.11497771256999
+    },
+    "foveal_ssim": {
+     "mean": 0.7108426967203436,
+     "worst": 0.24865730257139962
+    },
+    "full_ssim": {
+     "mean": 0.737831788888889,
+     "worst": 0.411492
+    },
+    "periph_ssim": {
+     "mean": 0.742399454927846,
+     "worst": 0.3987343315052033
+    },
+    "foveal_psnr_of_mean_mse": 24.965184480372386,
+    "disc_area_frac_mean": 0.1520101273148148,
+    "kbps_target": 2500
+   },
+   "goal_foveal_psnr": 28.024220018759046,
+   "tol_db": 0.5,
+   "probes": [
+    {
+     "bytes": 911339,
+     "kbps": 2430.2373333333335,
+     "frames_encoded": 90,
+     "frames_dropped": 0,
+     "keyframes": 2,
+     "max_frame_bytes": 40030,
+     "foveal_psnr": {
+      "mean": 31.39715271303031,
+      "worst": 29.456981071087757
+     },
+     "full_psnr": {
+      "mean": 26.090503290180486,
+      "worst": 25.18217498589943
+     },
+     "periph_psnr": {
+      "mean": 25.587805417223596,
+      "worst": 24.754061225661705
+     },
+     "foveal_ssim": {
+      "mean": 0.8234145863906813,
+      "worst": 0.7600099522309176
+     },
+     "full_ssim": {
+      "mean": 0.6235478333333334,
+      "worst": 0.585835
+     },
+     "periph_ssim": {
+      "mean": 0.5878425623327375,
+      "worst": 0.558250142775557
+     },
+     "foveal_psnr_of_mean_mse": 31.17823694163039,
+     "disc_area_frac_mean": 0.1520101273148148,
+     "kbps_target": 2500
+    },
+    {
+     "bytes": 527268,
+     "kbps": 1406.048,
+     "frames_encoded": 64,
+     "frames_dropped": 26,
+     "keyframes": 2,
+     "max_frame_bytes": 23838,
+     "foveal_psnr": {
+      "mean": 27.189278687924535,
+      "worst": 16.79511127325084
+     },
+     "full_psnr": {
+      "mean": 24.280447219143827,
+      "worst": 19.983002151221058
+     },
+     "periph_psnr": {
+      "mean": 24.072000113721923,
+      "worst": 20.01553798612198
+     },
+     "foveal_ssim": {
+      "mean": 0.6599021245618404,
+      "worst": 0.24878219331232865
+     },
+     "full_ssim": {
+      "mean": 0.5513389666666666,
+      "worst": 0.405313
+     },
+     "periph_ssim": {
+      "mean": 0.5319647821270856,
+      "worst": 0.4147754212116789
+     },
+     "foveal_psnr_of_mean_mse": 23.496721197515974,
+     "disc_area_frac_mean": 0.1520101273148148,
+     "kbps_target": 1270.0
+    },
+    {
+     "bytes": 750184,
+     "kbps": 2000.4906666666668,
+     "frames_encoded": 90,
+     "frames_dropped": 0,
+     "keyframes": 2,
+     "max_frame_bytes": 31646,
+     "foveal_psnr": {
+      "mean": 30.532531440285478,
+      "worst": 28.68378657442177
+     },
+     "full_psnr": {
+      "mean": 25.916119254892617,
+      "worst": 25.008395157236983
+     },
+     "periph_psnr": {
+      "mean": 25.446839693062252,
+      "worst": 24.59563483187385
+     },
+     "foveal_ssim": {
+      "mean": 0.7923139414012704,
+      "worst": 0.7328648572435674
+     },
+     "full_ssim": {
+      "mean": 0.6090487333333332,
+      "worst": 0.561391
+     },
+     "periph_ssim": {
+      "mean": 0.576130644747125,
+      "worst": 0.5382294425163643
+     },
+     "foveal_psnr_of_mean_mse": 30.363032361711454,
+     "disc_area_frac_mean": 0.1520101273148148,
+     "kbps_target": 1885.0
+    },
+    {
+     "bytes": 650622,
+     "kbps": 1734.992,
+     "frames_encoded": 79,
+     "frames_dropped": 11,
+     "keyframes": 2,
+     "max_frame_bytes": 28365,
+     "foveal_psnr": {
+      "mean": 29.130915575734853,
+      "worst": 16.77382862305928
+     },
+     "full_psnr": {
+      "mean": 25.307173138347896,
+      "worst": 19.951713934284935
+     },
+     "periph_psnr": {
+      "mean": 24.955995664265906,
+      "worst": 20.634126942604873
+     },
+     "foveal_ssim": {
+      "mean": 0.7350078677221832,
+      "worst": 0.2647244963919094
+     },
+     "full_ssim": {
+      "mean": 0.5862997444444443,
+      "worst": 0.411155
+     },
+     "periph_ssim": {
+      "mean": 0.5596424085282767,
+      "worst": 0.4251101781785247
+     },
+     "foveal_psnr_of_mean_mse": 26.172952520361648,
+     "disc_area_frac_mean": 0.1520101273148148,
+     "kbps_target": 1577.5
+    },
+    {
+     "bytes": 581503,
+     "kbps": 1550.6746666666668,
+     "frames_encoded": 71,
+     "frames_dropped": 19,
+     "keyframes": 2,
+     "max_frame_bytes": 26237,
+     "foveal_psnr": {
+      "mean": 28.0259916785967,
+      "worst": 16.79948345686697
+     },
+     "full_psnr": {
+      "mean": 24.75872549146462,
+      "worst": 19.804820437949452
+     },
+     "periph_psnr": {
+      "mean": 24.494985025969346,
+      "worst": 20.22161755662365
+     },
+     "foveal_ssim": {
+      "mean": 0.6929399512321878,
+      "worst": 0.25116760646407166
+     },
+     "full_ssim": {
+      "mean": 0.5674959000000004,
+      "worst": 0.407043
+     },
+     "periph_ssim": {
+      "mean": 0.5451224612712784,
+      "worst": 0.414612973918571
+     },
+     "foveal_psnr_of_mean_mse": 24.380169357218527,
+     "disc_area_frac_mean": 0.1520101273148148,
+     "kbps_target": 1423.75
+    },
+    {
+     "bytes": 556304,
+     "kbps": 1483.4773333333333,
+     "frames_encoded": 67,
+     "frames_dropped": 23,
+     "keyframes": 2,
+     "max_frame_bytes": 25196,
+     "foveal_psnr": {
+      "mean": 27.57709619010918,
+      "worst": 16.76645035672161
+     },
+     "full_psnr": {
+      "mean": 24.499415418326194,
+      "worst": 19.80092710855908
+     },
+     "periph_psnr": {
+      "mean": 24.270447470234352,
+      "worst": 20.012825340925083
+     },
+     "foveal_ssim": {
+      "mean": 0.6740686300572286,
+      "worst": 0.2524102693363145
+     },
+     "full_ssim": {
+      "mean": 0.5582022000000002,
+      "worst": 0.407359
+     },
+     "periph_ssim": {
+      "mean": 0.537782065006725,
+      "worst": 0.4151957282591985
+     },
+     "foveal_psnr_of_mean_mse": 23.9472481478067,
+     "disc_area_frac_mean": 0.1520101273148148,
+     "kbps_target": 1346.875
+    },
+    {
+     "bytes": 570957,
+     "kbps": 1522.552,
+     "frames_encoded": 69,
+     "frames_dropped": 21,
+     "keyframes": 2,
+     "max_frame_bytes": 25504,
+     "foveal_psnr": {
+      "mean": 28.059933698804763,
+      "worst": 16.779373046738904
+     },
+     "full_psnr": {
+      "mean": 24.74345715809227,
+      "worst": 19.796782316360517
+     },
+     "periph_psnr": {
+      "mean": 24.470973211182358,
+      "worst": 20.21701720056642
+     },
+     "foveal_ssim": {
+      "mean": 0.6937589662504973,
+      "worst": 0.24659660534607153
+     },
+     "full_ssim": {
+      "mean": 0.5669626888888889,
+      "worst": 0.409182
+     },
+     "periph_ssim": {
+      "mean": 0.5443252963656556,
+      "worst": 0.4167288464196982
+     },
+     "foveal_psnr_of_mean_mse": 24.505198474777494,
+     "disc_area_frac_mean": 0.1520101273148148,
+     "kbps_target": 1385.3125
+    }
+   ],
+   "glance": {
+    "bytes": 570957,
+    "kbps": 1522.552,
+    "frames_encoded": 69,
+    "frames_dropped": 21,
+    "keyframes": 2,
+    "max_frame_bytes": 25504,
+    "foveal_psnr": {
+     "mean": 28.059933698804763,
+     "worst": 16.779373046738904
+    },
+    "full_psnr": {
+     "mean": 24.74345715809227,
+     "worst": 19.796782316360517
+    },
+    "periph_psnr": {
+     "mean": 24.470973211182358,
+     "worst": 20.21701720056642
+    },
+    "foveal_ssim": {
+     "mean": 0.6937589662504973,
+     "worst": 0.24659660534607153
+    },
+    "full_ssim": {
+     "mean": 0.5669626888888889,
+     "worst": 0.409182
+    },
+    "periph_ssim": {
+     "mean": 0.5443252963656556,
+     "worst": 0.4167288464196982
+    },
+    "foveal_psnr_of_mean_mse": 24.505198474777494,
+    "disc_area_frac_mean": 0.1520101273148148,
+    "kbps_target": 1385.3125
+   },
+   "reached": true,
+   "percent_saved": 44.558992315355894
+  },
+  {
+   "experiment": "A",
+   "clip": "riverbed_1080p25.y4m",
+   "res": 1080,
+   "frames": 90,
+   "fovea_deg": 5.0,
+   "seed": 1,
+   "start_s": 0.0,
+   "synthetic_gaze": true,
+   "baseline_target_kbps": 4000,
+   "baseline": {
+    "bytes": 1657679,
+    "kbps": 4420.477333333333,
+    "frames_encoded": 59,
+    "frames_dropped": 31,
+    "keyframes": 2,
+    "max_frame_bytes": 99555,
+    "foveal_psnr": {
+     "mean": 28.072985331862256,
+     "worst": 16.392766761442516
+    },
+    "full_psnr": {
+     "mean": 28.3275275555545,
+     "worst": 19.46539019032763
+    },
+    "periph_psnr": {
+     "mean": 28.43991785131152,
+     "worst": 19.15527766402998
+    },
+    "foveal_ssim": {
+     "mean": 0.6889411709589479,
+     "worst": 0.2839474722653851
+    },
+    "full_ssim": {
+     "mean": 0.7158254333333335,
+     "worst": 0.452563
+    },
+    "periph_ssim": {
+     "mean": 0.7204510124594881,
+     "worst": 0.4384040433667391
+    },
+    "foveal_psnr_of_mean_mse": 23.469266915142526,
+    "disc_area_frac_mean": 0.15200748028120714,
+    "kbps_target": 4000
+   },
+   "goal_foveal_psnr": 27.572985331862256,
+   "tol_db": 0.5,
+   "probes": [
+    {
+     "bytes": 1532052,
+     "kbps": 4085.472,
+     "frames_encoded": 90,
+     "frames_dropped": 0,
+     "keyframes": 2,
+     "max_frame_bytes": 61743,
+     "foveal_psnr": {
+      "mean": 32.07239980109554,
+      "worst": 30.467812549407437
+     },
+     "full_psnr": {
+      "mean": 27.358414131379053,
+      "worst": 26.56470642702211
+     },
+     "periph_psnr": {
+      "mean": 26.881519464017835,
+      "worst": 26.01610399237984
+     },
+     "foveal_ssim": {
+      "mean": 0.8213571129633307,
+      "worst": 0.7677471991227273
+     },
+     "full_ssim": {
+      "mean": 0.6822410666666665,
+      "worst": 0.647926
+     },
+     "periph_ssim": {
+      "mean": 0.6571425908220294,
+      "worst": 0.6310182606870496
+     },
+     "foveal_psnr_of_mean_mse": 31.908093203619302,
+     "disc_area_frac_mean": 0.15200748028120714,
+     "kbps_target": 4000
+    },
+    {
+     "bytes": 866306,
+     "kbps": 2310.1493333333333,
+     "frames_encoded": 51,
+     "frames_dropped": 39,
+     "keyframes": 2,
+     "max_frame_bytes": 35148,
+     "foveal_psnr": {
+      "mean": 27.9909373364005,
+      "worst": 16.696750636706344
+     },
+     "full_psnr": {
+      "mean": 25.201220562364174,
+      "worst": 19.733698302046626
+     },
+     "periph_psnr": {
+      "mean": 24.989740206520537,
+      "worst": 19.903108158726994
+     },
+     "foveal_ssim": {
+      "mean": 0.6857974157017165,
+      "worst": 0.31180353413074147
+     },
+     "full_ssim": {
+      "mean": 0.6189533666666669,
+      "worst": 0.472045
+     },
+     "periph_ssim": {
+      "mean": 0.6068049665380135,
+      "worst": 0.4761928031792936
+     },
+     "foveal_psnr_of_mean_mse": 23.799785024888923,
+     "disc_area_frac_mean": 0.15200748028120714,
+     "kbps_target": 2020.0
+    },
+    {
+     "bytes": 458311,
+     "kbps": 1222.1626666666668,
+     "frames_encoded": 27,
+     "frames_dropped": 63,
+     "keyframes": 2,
+     "max_frame_bytes": 22689,
+     "foveal_psnr": {
+      "mean": 22.88164733852774,
+      "worst": 12.700553817665636
+     },
+     "full_psnr": {
+      "mean": 21.833721261190963,
+      "worst": 16.63257967286219
+     },
+     "periph_psnr": {
+      "mean": 21.917951328452578,
+      "worst": 17.16061206744373
+     },
+     "foveal_ssim": {
+      "mean": 0.5242506126500653,
+      "worst": 0.24245374191450153
+     },
+     "full_ssim": {
+      "mean": 0.5322178999999997,
+      "worst": 0.415909
+     },
+     "periph_ssim": {
+      "mean": 0.5335295304846107,
+      "worst": 0.4143784078152464
+     },
+     "foveal_psnr_of_mean_mse": 19.101211800673678,
+     "disc_area_frac_mean": 0.15200748028120714,
+     "kbps_target": 1030.0
+    },
+    {
+     "bytes": 665378,
+     "kbps": 1774.3413333333333,
+     "frames_encoded": 39,
+     "frames_dropped": 51,
+     "keyframes": 2,
+     "max_frame_bytes": 29023,
+     "foveal_psnr": {
+      "mean": 24.98484407091872,
+      "worst": 13.839020655522123
+     },
+     "full_psnr": {
+      "mean": 23.44058163667212,
+      "worst": 17.46322220093298
+     },
+     "periph_psnr": {
+      "mean": 23.447460159470882,
+      "worst": 18.533690106549493
+     },
+     "foveal_ssim": {
+      "mean": 0.5905104167709314,
+      "worst": 0.2417435631817002
+     },
+     "full_ssim": {
+      "mean": 0.5716142666666664,
+      "worst": 0.421811
+     },
+     "periph_ssim": {
+      "mean": 0.5682911408826479,
+      "worst": 0.444598197991273
+     },
+     "foveal_psnr_of_mean_mse": 20.634230126702448,
+     "disc_area_frac_mean": 0.15200748028120714,
+     "kbps_target": 1525.0
+    },
+    {
+     "bytes": 768487,
+     "kbps": 2049.2986666666666,
+     "frames_encoded": 44,
+     "frames_dropped": 46,
+     "keyframes": 2,
+     "max_frame_bytes": 31960,
+     "foveal_psnr": {
+      "mean": 25.693492632316534,
+      "worst": 13.846092211802661
+     },
+     "full_psnr": {
+      "mean": 23.727922051799585,
+      "worst": 17.497019607446788
+     },
+     "periph_psnr": {
+      "mean": 23.656965287903127,
+      "worst": 17.868128863814604
+     },
+     "foveal_ssim": {
+      "mean": 0.6149412968826675,
+      "worst": 0.2502404509811007
+     },
+     "full_ssim": {
+      "mean": 0.5793795888888891,
+      "worst": 0.421634
+     },
+     "periph_ssim": {
+      "mean": 0.5727811205590182,
+      "worst": 0.42499455245679196
+     },
+     "foveal_psnr_of_mean_mse": 21.192700686926955,
+     "disc_area_frac_mean": 0.15200748028120714,
+     "kbps_target": 1772.5
+    },
+    {
+     "bytes": 829002,
+     "kbps": 2210.672,
+     "frames_encoded": 47,
+     "frames_dropped": 43,
+     "keyframes": 2,
+     "max_frame_bytes": 33485,
+     "foveal_psnr": {
+      "mean": 26.127409283743667,
+      "worst": 15.441736612546524
+     },
+     "full_psnr": {
+      "mean": 24.033324216997354,
+      "worst": 17.886234281587896
+     },
+     "periph_psnr": {
+      "mean": 23.934240236260777,
+      "worst": 18.561980410921784
+     },
+     "foveal_ssim": {
+      "mean": 0.6273770248140909,
+      "worst": 0.2470495862392943
+     },
+     "full_ssim": {
+      "mean": 0.5866299111111112,
+      "worst": 0.426265
+     },
+     "periph_ssim": {
+      "mean": 0.5790345565240202,
+      "worst": 0.4385188694066361
+     },
+     "foveal_psnr_of_mean_mse": 21.815648412987343,
+     "disc_area_frac_mean": 0.15200748028120714,
+     "kbps_target": 1896.25
+    },
+    {
+     "bytes": 854199,
+     "kbps": 2277.864,
+     "frames_encoded": 51,
+     "frames_dropped": 39,
+     "keyframes": 2,
+     "max_frame_bytes": 34318,
+     "foveal_psnr": {
+      "mean": 28.03344548146887,
+      "worst": 16.701431375243544
+     },
+     "full_psnr": {
+      "mean": 25.26661299451079,
+      "worst": 19.717584391095848
+     },
+     "periph_psnr": {
+      "mean": 25.05994587826938,
+      "worst": 19.95966505756519
+     },
+     "foveal_ssim": {
+      "mean": 0.6879006309636583,
+      "worst": 0.31003638203302875
+     },
+     "full_ssim": {
+      "mean": 0.6206729333333333,
+      "worst": 0.471001
+     },
+     "periph_ssim": {
+      "mean": 0.6084365763446166,
+      "worst": 0.47655953406193097
+     },
+     "foveal_psnr_of_mean_mse": 23.77433545422766,
+     "disc_area_frac_mean": 0.15200748028120714,
+     "kbps_target": 1958.125
+    }
+   ],
+   "glance": {
+    "bytes": 854199,
+    "kbps": 2277.864,
+    "frames_encoded": 51,
+    "frames_dropped": 39,
+    "keyframes": 2,
+    "max_frame_bytes": 34318,
+    "foveal_psnr": {
+     "mean": 28.03344548146887,
+     "worst": 16.701431375243544
+    },
+    "full_psnr": {
+     "mean": 25.26661299451079,
+     "worst": 19.717584391095848
+    },
+    "periph_psnr": {
+     "mean": 25.05994587826938,
+     "worst": 19.95966505756519
+    },
+    "foveal_ssim": {
+     "mean": 0.6879006309636583,
+     "worst": 0.31003638203302875
+    },
+    "full_ssim": {
+     "mean": 0.6206729333333333,
+     "worst": 0.471001
+    },
+    "periph_ssim": {
+     "mean": 0.6084365763446166,
+     "worst": 0.47655953406193097
+    },
+    "foveal_psnr_of_mean_mse": 23.77433545422766,
+    "disc_area_frac_mean": 0.15200748028120714,
+    "kbps_target": 1958.125
+   },
+   "reached": true,
+   "percent_saved": 48.470180294254796
+  },
+  {
+   "experiment": "A",
+   "clip": "spreadsheet_1080p30.y4m",
+   "res": 720,
+   "frames": 90,
+   "fovea_deg": 5.0,
+   "seed": 1,
+   "start_s": 0.0,
+   "synthetic_gaze": true,
+   "baseline_target_kbps": 2500,
+   "baseline": {
+    "bytes": 1058366,
+    "kbps": 2822.3093333333336,
+    "frames_encoded": 57,
+    "frames_dropped": 33,
+    "keyframes": 2,
+    "max_frame_bytes": 98759,
+    "foveal_psnr": {
+     "mean": 26.511545779644667,
+     "worst": 13.425765739353974
+    },
+    "full_psnr": {
+     "mean": 26.408190200038355,
+     "worst": 14.5153761149865
+    },
+    "periph_psnr": {
+     "mean": 26.4403828439855,
+     "worst": 14.236578064719506
+    },
+    "foveal_ssim": {
+     "mean": 0.8281479770130078,
+     "worst": 0.29614076227258834
+    },
+    "full_ssim": {
+     "mean": 0.8371768666666661,
+     "worst": 0.456469
+    },
+    "periph_ssim": {
+     "mean": 0.8390468738184003,
+     "worst": 0.4531588982120107
+    },
+    "foveal_psnr_of_mean_mse": 22.021663763042124,
+    "disc_area_frac_mean": 0.1520101273148148,
+    "kbps_target": 2500
+   },
+   "goal_foveal_psnr": 26.011545779644667,
+   "tol_db": 0.5,
+   "probes": [
+    {
+     "bytes": 991392,
+     "kbps": 2643.712,
+     "frames_encoded": 90,
+     "frames_dropped": 0,
+     "keyframes": 2,
+     "max_frame_bytes": 46929,
+     "foveal_psnr": {
+      "mean": 31.10641846332553,
+      "worst": 25.189939055973834
+     },
+     "full_psnr": {
+      "mean": 20.94339480377002,
+      "worst": 19.621830547779275
+     },
+     "periph_psnr": {
+      "mean": 20.319207682556282,
+      "worst": 18.919349910225375
+     },
+     "foveal_ssim": {
+      "mean": 0.921105276514011,
+      "worst": 0.8354064925297287
+     },
+     "full_ssim": {
+      "mean": 0.6863588555555556,
+      "worst": 0.607362
+     },
+     "periph_ssim": {
+      "mean": 0.6451237240567401,
+      "worst": 0.5724621183499539
+     },
+     "foveal_psnr_of_mean_mse": 29.775075111425178,
+     "disc_area_frac_mean": 0.1520101273148148,
+     "kbps_target": 2500
+    },
+    {
+     "bytes": 520944,
+     "kbps": 1389.184,
+     "frames_encoded": 53,
+     "frames_dropped": 37,
+     "keyframes": 2,
+     "max_frame_bytes": 31178,
+     "foveal_psnr": {
+      "mean": 24.734318189848803,
+      "worst": 13.614862794267227
+     },
+     "full_psnr": {
+      "mean": 19.437847827674357,
+      "worst": 15.206271291241078
+     },
+     "periph_psnr": {
+      "mean": 19.06206998213844,
+      "worst": 15.095895086623068
+     },
+     "foveal_ssim": {
+      "mean": 0.7618936939092634,
+      "worst": 0.29008356133753455
+     },
+     "full_ssim": {
+      "mean": 0.6177467777777778,
+      "worst": 0.42492
+     },
+     "periph_ssim": {
+      "mean": 0.5922366696867342,
+      "worst": 0.4506298839169782
+     },
+     "foveal_psnr_of_mean_mse": 20.231155484715956,
+     "disc_area_frac_mean": 0.1520101273148148,
+     "kbps_target": 1270.0
+    },
+    {
+     "bytes": 771650,
+     "kbps": 2057.733333333333,
+     "frames_encoded": 84,
+     "frames_dropped": 6,
+     "keyframes": 2,
+     "max_frame_bytes": 39142,
+     "foveal_psnr": {
+      "mean": 29.207066407545327,
+      "worst": 15.278043863244266
+     },
+     "full_psnr": {
+      "mean": 20.74040436867713,
+      "worst": 15.928074814919452
+     },
+     "periph_psnr": {
+      "mean": 20.157499234142414,
+      "worst": 16.06387680882679
+     },
+     "foveal_ssim": {
+      "mean": 0.8925713362124815,
+      "worst": 0.5266141355828845
+     },
+     "full_ssim": {
+      "mean": 0.6745053222222224,
+      "worst": 0.504953
+     },
+     "periph_ssim": {
+      "mean": 0.6361238997028204,
+      "worst": 0.5008227716517122
+     },
+     "foveal_psnr_of_mean_mse": 27.2110212223105,
+     "disc_area_frac_mean": 0.1520101273148148,
+     "kbps_target": 1885.0
+    },
+    {
+     "bytes": 647766,
+     "kbps": 1727.376,
+     "frames_encoded": 74,
+     "frames_dropped": 16,
+     "keyframes": 2,
+     "max_frame_bytes": 35866,
+     "foveal_psnr": {
+      "mean": 27.277069675297824,
+      "worst": 13.631781655584591
+     },
+     "full_psnr": {
+      "mean": 20.27389609859404,
+      "worst": 15.232863484673878
+     },
+     "periph_psnr": {
+      "mean": 19.77817176177093,
+      "worst": 15.48752502050479
+     },
+     "foveal_ssim": {
+      "mean": 0.8424625048222651,
+      "worst": 0.3037840756174405
+     },
+     "full_ssim": {
+      "mean": 0.6522906666666668,
+      "worst": 0.43892
+     },
+     "periph_ssim": {
+      "mean": 0.6191279855757745,
+      "worst": 0.4646869882366621
+     },
+     "foveal_psnr_of_mean_mse": 23.323608154105155,
+     "disc_area_frac_mean": 0.1520101273148148,
+     "kbps_target": 1577.5
+    },
+    {
+     "bytes": 597077,
+     "kbps": 1592.2053333333333,
+     "frames_encoded": 62,
+     "frames_dropped": 28,
+     "keyframes": 2,
+     "max_frame_bytes": 33689,
+     "foveal_psnr": {
+      "mean": 26.540675700593603,
+      "worst": 13.610838265982416
+     },
+     "full_psnr": {
+      "mean": 20.117608836537006,
+      "worst": 15.249988921312953
+     },
+     "periph_psnr": {
+      "mean": 19.64767009649288,
+      "worst": 15.490339449233339
+     },
+     "foveal_ssim": {
+      "mean": 0.8237808649317004,
+      "worst": 0.29611578412440254
+     },
+     "full_ssim": {
+      "mean": 0.6449395888888888,
+      "worst": 0.436493
+     },
+     "periph_ssim": {
+      "mean": 0.6137191909323396,
+      "worst": 0.46325936939206613
+     },
+     "foveal_psnr_of_mean_mse": 22.67153814089458,
+     "disc_area_frac_mean": 0.1520101273148148,
+     "kbps_target": 1423.75
+    },
+    {
+     "bytes": 570382,
+     "kbps": 1521.0186666666668,
+     "frames_encoded": 59,
+     "frames_dropped": 31,
+     "keyframes": 2,
+     "max_frame_bytes": 32547,
+     "foveal_psnr": {
+      "mean": 26.004798442515447,
+      "worst": 13.625901460250343
+     },
+     "full_psnr": {
+      "mean": 20.017517528103635,
+      "worst": 15.251062905230482
+     },
+     "periph_psnr": {
+      "mean": 19.55954060239503,
+      "worst": 15.486456015627468
+     },
+     "foveal_ssim": {
+      "mean": 0.8106510660714968,
+      "worst": 0.29852617542433135
+     },
+     "full_ssim": {
+      "mean": 0.6401460111111109,
+      "worst": 0.43735
+     },
+     "periph_ssim": {
+      "mean": 0.6098945894630832,
+      "worst": 0.4579700742432895
+     },
+     "foveal_psnr_of_mean_mse": 22.171718426393458,
+     "disc_area_frac_mean": 0.1520101273148148,
+     "kbps_target": 1346.875
+    },
+    {
+     "bytes": 572697,
+     "kbps": 1527.192,
+     "frames_encoded": 59,
+     "frames_dropped": 31,
+     "keyframes": 2,
+     "max_frame_bytes": 32807,
+     "foveal_psnr": {
+      "mean": 25.981514828201988,
+      "worst": 13.626670412259793
+     },
+     "full_psnr": {
+      "mean": 19.93486249121929,
+      "worst": 15.24574033938821
+     },
+     "periph_psnr": {
+      "mean": 19.48165466883887,
+      "worst": 15.103795118483623
+     },
+     "foveal_ssim": {
+      "mean": 0.8072424769652893,
+      "worst": 0.2969088403293013
+     },
+     "full_ssim": {
+      "mean": 0.6374790222222224,
+      "worst": 0.435411
+     },
+     "periph_ssim": {
+      "mean": 0.6072561581299073,
+      "worst": 0.4592344269178642
+     },
+     "foveal_psnr_of_mean_mse": 21.909692538371775,
+     "disc_area_frac_mean": 0.1520101273148148,
+     "kbps_target": 1385.3125
+    }
+   ],
+   "glance": {
+    "bytes": 597077,
+    "kbps": 1592.2053333333333,
+    "frames_encoded": 62,
+    "frames_dropped": 28,
+    "keyframes": 2,
+    "max_frame_bytes": 33689,
+    "foveal_psnr": {
+     "mean": 26.540675700593603,
+     "worst": 13.610838265982416
+    },
+    "full_psnr": {
+     "mean": 20.117608836537006,
+     "worst": 15.249988921312953
+    },
+    "periph_psnr": {
+     "mean": 19.64767009649288,
+     "worst": 15.490339449233339
+    },
+    "foveal_ssim": {
+     "mean": 0.8237808649317004,
+     "worst": 0.29611578412440254
+    },
+    "full_ssim": {
+     "mean": 0.6449395888888888,
+     "worst": 0.436493
+    },
+    "periph_ssim": {
+     "mean": 0.6137191909323396,
+     "worst": 0.46325936939206613
+    },
+    "foveal_psnr_of_mean_mse": 22.67153814089458,
+    "disc_area_frac_mean": 0.1520101273148148,
+    "kbps_target": 1423.75
+   },
+   "reached": true,
+   "percent_saved": 43.58501690341527
+  },
+  {
+   "experiment": "A",
+   "clip": "spreadsheet_1080p30.y4m",
+   "res": 1080,
+   "frames": 90,
+   "fovea_deg": 5.0,
+   "seed": 1,
+   "start_s": 0.0,
+   "synthetic_gaze": true,
+   "baseline_target_kbps": 4000,
+   "baseline": {
+    "bytes": 1700179,
+    "kbps": 4533.810666666667,
+    "frames_encoded": 47,
+    "frames_dropped": 43,
+    "keyframes": 2,
+    "max_frame_bytes": 137501,
+    "foveal_psnr": {
+     "mean": 26.299115573201444,
+     "worst": 13.212552618852529
+    },
+    "full_psnr": {
+     "mean": 26.24378969411751,
+     "worst": 13.576355224126267
+    },
+    "periph_psnr": {
+     "mean": 26.288249341097238,
+     "worst": 13.43815262791492
+    },
+    "foveal_ssim": {
+     "mean": 0.8224790748491677,
+     "worst": 0.36848055263625445
+    },
+    "full_ssim": {
+     "mean": 0.8345174111111109,
+     "worst": 0.469181
+    },
+    "periph_ssim": {
+     "mean": 0.8372110430676162,
+     "worst": 0.45934261526621434
+    },
+    "foveal_psnr_of_mean_mse": 20.873424746763078,
+    "disc_area_frac_mean": 0.15200748028120714,
+    "kbps_target": 4000
+   },
+   "goal_foveal_psnr": 25.799115573201444,
+   "tol_db": 0.5,
+   "probes": [
+    {
+     "bytes": 1639240,
+     "kbps": 4371.306666666667,
+     "frames_encoded": 89,
+     "frames_dropped": 1,
+     "keyframes": 2,
+     "max_frame_bytes": 68853,
+     "foveal_psnr": {
+      "mean": 31.534500842607915,
+      "worst": 27.17221339975979
+     },
+     "full_psnr": {
+      "mean": 21.170048567924287,
+      "worst": 19.848136981432326
+     },
+     "periph_psnr": {
+      "mean": 20.531453003901408,
+      "worst": 19.1361452851892
+     },
+     "foveal_ssim": {
+      "mean": 0.924156907006079,
+      "worst": 0.8653924939999575
+     },
+     "full_ssim": {
+      "mean": 0.725581144444445,
+      "worst": 0.659078
+     },
+     "periph_ssim": {
+      "mean": 0.6907254831382436,
+      "worst": 0.6305717802990243
+     },
+     "foveal_psnr_of_mean_mse": 30.739949524239588,
+     "disc_area_frac_mean": 0.15200748028120714,
+     "kbps_target": 4000
+    },
+    {
+     "bytes": 904073,
+     "kbps": 2410.8613333333333,
+     "frames_encoded": 46,
+     "frames_dropped": 44,
+     "keyframes": 2,
+     "max_frame_bytes": 44925,
+     "foveal_psnr": {
+      "mean": 25.55435156884321,
+      "worst": 13.269512384563582
+     },
+     "full_psnr": {
+      "mean": 19.674012112071352,
+      "worst": 14.741081998087516
+     },
+     "periph_psnr": {
+      "mean": 19.278245307826378,
+      "worst": 14.784809988158488
+     },
+     "foveal_ssim": {
+      "mean": 0.7995710844694947,
+      "worst": 0.3742689813629808
+     },
+     "full_ssim": {
+      "mean": 0.6708726111111111,
+      "worst": 0.503501
+     },
+     "periph_ssim": {
+      "mean": 0.6483120389258419,
+      "worst": 0.5207995185836805
+     },
+     "foveal_psnr_of_mean_mse": 20.179043469724647,
+     "disc_area_frac_mean": 0.15200748028120714,
+     "kbps_target": 2020.0
+    },
+    {
+     "bytes": 1256111,
+     "kbps": 3349.6293333333333,
+     "frames_encoded": 71,
+     "frames_dropped": 19,
+     "keyframes": 2,
+     "max_frame_bytes": 58504,
+     "foveal_psnr": {
+      "mean": 28.80520022686515,
+      "worst": 13.217934742820239
+     },
+     "full_psnr": {
+      "mean": 20.70006741411672,
+      "worst": 14.937723026681681
+     },
+     "periph_psnr": {
+      "mean": 20.16185923287445,
+      "worst": 15.182127711301739
+     },
+     "foveal_ssim": {
+      "mean": 0.8732544429633892,
+      "worst": 0.3756676955321142
+     },
+     "full_ssim": {
+      "mean": 0.7058888777777779,
+      "worst": 0.502583
+     },
+     "periph_ssim": {
+      "mean": 0.676668987905182,
+      "worst": 0.526783804713012
+     },
+     "foveal_psnr_of_mean_mse": 24.3537961663393,
+     "disc_area_frac_mean": 0.15200748028120714,
+     "kbps_target": 3010.0
+    },
+    {
+     "bytes": 1051947,
+     "kbps": 2805.192,
+     "frames_encoded": 59,
+     "frames_dropped": 31,
+     "keyframes": 2,
+     "max_frame_bytes": 51872,
+     "foveal_psnr": {
+      "mean": 26.948751224547166,
+      "worst": 13.270512603165638
+     },
+     "full_psnr": {
+      "mean": 20.1644771526264,
+      "worst": 14.44600085941869
+     },
+     "periph_psnr": {
+      "mean": 19.694040186767324,
+      "worst": 14.393097551028642
+     },
+     "foveal_ssim": {
+      "mean": 0.8391860159510234,
+      "worst": 0.4280268900679962
+     },
+     "full_ssim": {
+      "mean": 0.688022522222222,
+      "worst": 0.492742
+     },
+     "periph_ssim": {
+      "mean": 0.6613516133478943,
+      "worst": 0.4881310408900764
+     },
+     "foveal_psnr_of_mean_mse": 21.912254535417727,
+     "disc_area_frac_mean": 0.15200748028120714,
+     "kbps_target": 2515.0
+    },
+    {
+     "bytes": 981190,
+     "kbps": 2616.5066666666667,
+     "frames_encoded": 51,
+     "frames_dropped": 39,
+     "keyframes": 2,
+     "max_frame_bytes": 48343,
+     "foveal_psnr": {
+      "mean": 25.86366341633445,
+      "worst": 13.234717924003496
+     },
+     "full_psnr": {
+      "mean": 19.873760581001683,
+      "worst": 14.456647983432699
+     },
+     "periph_psnr": {
+      "mean": 19.452895641298277,
+      "worst": 14.39836777716944
+     },
+     "foveal_ssim": {
+      "mean": 0.8019943271848389,
+      "worst": 0.3776658586308762
+     },
+     "full_ssim": {
+      "mean": 0.6746567111111115,
+      "worst": 0.490599
+     },
+     "periph_ssim": {
+      "mean": 0.6519371461588837,
+      "worst": 0.4891432130543655
+     },
+     "foveal_psnr_of_mean_mse": 20.935103453737,
+     "disc_area_frac_mean": 0.15200748028120714,
+     "kbps_target": 2267.5
+    },
+    {
+     "bytes": 934336,
+     "kbps": 2491.5626666666667,
+     "frames_encoded": 50,
+     "frames_dropped": 40,
+     "keyframes": 2,
+     "max_frame_bytes": 46687,
+     "foveal_psnr": {
+      "mean": 26.05502272902468,
+      "worst": 13.240782692447679
+     },
+     "full_psnr": {
+      "mean": 19.86613713457459,
+      "worst": 14.449274118314584
+     },
+     "periph_psnr": {
+      "mean": 19.43405468730225,
+      "worst": 14.39189972516388
+     },
+     "foveal_ssim": {
+      "mean": 0.8099694407363858,
+      "worst": 0.379095794098428
+     },
+     "full_ssim": {
+      "mean": 0.676171388888889,
+      "worst": 0.494958
+     },
+     "periph_ssim": {
+      "mean": 0.6527853404539266,
+      "worst": 0.4923911610659959
+     },
+     "foveal_psnr_of_mean_mse": 21.021519332321617,
+     "disc_area_frac_mean": 0.15200748028120714,
+     "kbps_target": 2143.75
+    },
+    {
+     "bytes": 921676,
+     "kbps": 2457.8026666666665,
+     "frames_encoded": 47,
+     "frames_dropped": 43,
+     "keyframes": 2,
+     "max_frame_bytes": 45489,
+     "foveal_psnr": {
+      "mean": 25.657837553951513,
+      "worst": 13.260340006696723
+     },
+     "full_psnr": {
+      "mean": 19.88741594904062,
+      "worst": 14.784175552903134
+     },
+     "periph_psnr": {
+      "mean": 19.48753307751829,
+      "worst": 15.021517477472045
+     },
+     "foveal_ssim": {
+      "mean": 0.802029464326844,
+      "worst": 0.37099698928875813
+     },
+     "full_ssim": {
+      "mean": 0.6775696888888889,
+      "worst": 0.499446
+     },
+     "periph_ssim": {
+      "mean": 0.655194812379563,
+      "worst": 0.5210682477517862
+     },
+     "foveal_psnr_of_mean_mse": 20.49608814714169,
+     "disc_area_frac_mean": 0.15200748028120714,
+     "kbps_target": 2081.875
+    }
+   ],
+   "glance": {
+    "bytes": 934336,
+    "kbps": 2491.5626666666667,
+    "frames_encoded": 50,
+    "frames_dropped": 40,
+    "keyframes": 2,
+    "max_frame_bytes": 46687,
+    "foveal_psnr": {
+     "mean": 26.05502272902468,
+     "worst": 13.240782692447679
+    },
+    "full_psnr": {
+     "mean": 19.86613713457459,
+     "worst": 14.449274118314584
+    },
+    "periph_psnr": {
+     "mean": 19.43405468730225,
+     "worst": 14.39189972516388
+    },
+    "foveal_ssim": {
+     "mean": 0.8099694407363858,
+     "worst": 0.379095794098428
+    },
+    "full_ssim": {
+     "mean": 0.676171388888889,
+     "worst": 0.494958
+    },
+    "periph_ssim": {
+     "mean": 0.6527853404539266,
+     "worst": 0.4923911610659959
+    },
+    "foveal_psnr_of_mean_mse": 21.021519332321617,
+    "disc_area_frac_mean": 0.15200748028120714,
+    "kbps_target": 2143.75
+   },
+   "reached": true,
+   "percent_saved": 45.04484527805602
+  },
+  {
+   "experiment": "A",
+   "clip": "csgo_1080p60_10s.y4m",
+   "res": 720,
+   "frames": 90,
+   "fovea_deg": 5.0,
+   "seed": 1,
+   "start_s": 6.9,
+   "synthetic_gaze": true,
+   "baseline_target_kbps": 2500,
+   "baseline": {
+    "bytes": 1019619,
+    "kbps": 2718.984,
+    "frames_encoded": 86,
+    "frames_dropped": 4,
+    "keyframes": 2,
+    "max_frame_bytes": 64746,
+    "foveal_psnr": {
+     "mean": 29.36751881272065,
+     "worst": 15.91376262659822
+    },
+    "full_psnr": {
+     "mean": 29.875020915818727,
+     "worst": 16.43708686792776
+    },
+    "periph_psnr": {
+     "mean": 30.087064096524305,
+     "worst": 16.544462668194818
+    },
+    "foveal_ssim": {
+     "mean": 0.7639667795513465,
+     "worst": 0.17151468621486277
+    },
+    "full_ssim": {
+     "mean": 0.7790866222222227,
+     "worst": 0.33104
+    },
+    "periph_ssim": {
+     "mean": 0.7825112870031656,
+     "worst": 0.3614613517588524
+    },
+    "foveal_psnr_of_mean_mse": 27.224031163408892,
+    "disc_area_frac_mean": 0.1520101273148148,
+    "kbps_target": 2500
+   },
+   "goal_foveal_psnr": 28.86751881272065,
+   "tol_db": 0.5,
+   "probes": [
+    {
+     "bytes": 916859,
+     "kbps": 2444.9573333333333,
+     "frames_encoded": 90,
+     "frames_dropped": 0,
+     "keyframes": 2,
+     "max_frame_bytes": 63721,
+     "foveal_psnr": {
+      "mean": 31.173983425509736,
+      "worst": 27.558886472878296
+     },
+     "full_psnr": {
+      "mean": 25.402258676704555,
+      "worst": 23.317810875350546
+     },
+     "periph_psnr": {
+      "mean": 24.89058988382696,
+      "worst": 22.936782500315815
+     },
+     "foveal_ssim": {
+      "mean": 0.8285574621562576,
+      "worst": 0.693395247999675
+     },
+     "full_ssim": {
+      "mean": 0.6543405555555555,
+      "worst": 0.518127
+     },
+     "periph_ssim": {
+      "mean": 0.6243570348959444,
+      "worst": 0.4776702543601459
+     },
+     "foveal_psnr_of_mean_mse": 30.58388444716197,
+     "disc_area_frac_mean": 0.1520101273148148,
+     "kbps_target": 2500
+    },
+    {
+     "bytes": 521018,
+     "kbps": 1389.3813333333333,
+     "frames_encoded": 79,
+     "frames_dropped": 11,
+     "keyframes": 2,
+     "max_frame_bytes": 31725,
+     "foveal_psnr": {
+      "mean": 28.0236488540191,
+      "worst": 15.283157194537193
+     },
+     "full_psnr": {
+      "mean": 24.309294408880955,
+      "worst": 14.864598435640284
+     },
+     "periph_psnr": {
+      "mean": 23.938600627472542,
+      "worst": 14.789164234584165
+     },
+     "foveal_ssim": {
+      "mean": 0.7114489512882487,
+      "worst": 0.17606646025433392
+     },
+     "full_ssim": {
+      "mean": 0.6033150666666666,
+      "worst": 0.336369
+     },
+     "periph_ssim": {
+      "mean": 0.5856232188162346,
+      "worst": 0.33756104261545306
+     },
+     "foveal_psnr_of_mean_mse": 25.189746358142763,
+     "disc_area_frac_mean": 0.1520101273148148,
+     "kbps_target": 1270.0
+    },
+    {
+     "bytes": 718691,
+     "kbps": 1916.5093333333332,
+     "frames_encoded": 90,
+     "frames_dropped": 0,
+     "keyframes": 2,
+     "max_frame_bytes": 47925,
+     "foveal_psnr": {
+      "mean": 30.09943051095175,
+      "worst": 26.9252221166896
+     },
+     "full_psnr": {
+      "mean": 25.249022719127147,
+      "worst": 23.181469626511824
+     },
+     "periph_psnr": {
+      "mean": 24.78350803998301,
+      "worst": 22.8276817324862
+     },
+     "foveal_ssim": {
+      "mean": 0.7935459013383344,
+      "worst": 0.6562068170269848
+     },
+     "full_ssim": {
+      "mean": 0.6401014777777776,
+      "worst": 0.509915
+     },
+     "periph_ssim": {
+      "mean": 0.6139152365404816,
+      "worst": 0.4696527522734263
+     },
+     "foveal_psnr_of_mean_mse": 29.60141932950322,
+     "disc_area_frac_mean": 0.1520101273148148,
+     "kbps_target": 1885.0
+    },
+    {
+     "bytes": 635908,
+     "kbps": 1695.7546666666667,
+     "frames_encoded": 90,
+     "frames_dropped": 0,
+     "keyframes": 2,
+     "max_frame_bytes": 39935,
+     "foveal_psnr": {
+      "mean": 29.594125242852968,
+      "worst": 26.366633067668552
+     },
+     "full_psnr": {
+      "mean": 25.170742128451447,
+      "worst": 23.11254567595562
+     },
+     "periph_psnr": {
+      "mean": 24.728618114269523,
+      "worst": 22.783827706393698
+     },
+     "foveal_ssim": {
+      "mean": 0.7751500930846641,
+      "worst": 0.6501939797155848
+     },
+     "full_ssim": {
+      "mean": 0.6331713333333332,
+      "worst": 0.501225
+     },
+     "periph_ssim": {
+      "mean": 0.6090512414284733,
+      "worst": 0.4617252207529763
+     },
+     "foveal_psnr_of_mean_mse": 29.15983982769049,
+     "disc_area_frac_mean": 0.1520101273148148,
+     "kbps_target": 1577.5
+    },
+    {
+     "bytes": 579063,
+     "kbps": 1544.168,
+     "frames_encoded": 86,
+     "frames_dropped": 4,
+     "keyframes": 2,
+     "max_frame_bytes": 36090,
+     "foveal_psnr": {
+      "mean": 28.919036712447724,
+      "worst": 16.196144767865327
+     },
+     "full_psnr": {
+      "mean": 24.86197687936388,
+      "worst": 17.194100782552916
+     },
+     "periph_psnr": {
+      "mean": 24.454765654597036,
+      "worst": 17.413488266051623
+     },
+     "foveal_ssim": {
+      "mean": 0.7465633438166352,
+      "worst": 0.18599419787128835
+     },
+     "full_ssim": {
+      "mean": 0.6207360111111114,
+      "worst": 0.365068
+     },
+     "periph_ssim": {
+      "mean": 0.599667444716887,
+      "worst": 0.3944801544174076
+     },
+     "foveal_psnr_of_mean_mse": 27.17813989368775,
+     "disc_area_frac_mean": 0.1520101273148148,
+     "kbps_target": 1423.75
+    },
+    {
+     "bytes": 548769,
+     "kbps": 1463.384,
+     "frames_encoded": 82,
+     "frames_dropped": 8,
+     "keyframes": 2,
+     "max_frame_bytes": 33889,
+     "foveal_psnr": {
+      "mean": 28.453694404246264,
+      "worst": 15.248947354171927
+     },
+     "full_psnr": {
+      "mean": 24.530427538248368,
+      "worst": 14.860669557452791
+     },
+     "periph_psnr": {
+      "mean": 24.136625137224442,
+      "worst": 14.790410148619541
+     },
+     "foveal_ssim": {
+      "mean": 0.7270612615922757,
+      "worst": 0.17463037242295099
+     },
+     "full_ssim": {
+      "mean": 0.6106217222222221,
+      "worst": 0.351759
+     },
+     "periph_ssim": {
+      "mean": 0.5913454570329832,
+      "worst": 0.3811040127129319
+     },
+     "foveal_psnr_of_mean_mse": 26.031205504238134,
+     "disc_area_frac_mean": 0.1520101273148148,
+     "kbps_target": 1346.875
+    },
+    {
+     "bytes": 566859,
+     "kbps": 1511.624,
+     "frames_encoded": 85,
+     "frames_dropped": 5,
+     "keyframes": 2,
+     "max_frame_bytes": 34946,
+     "foveal_psnr": {
+      "mean": 28.738418652123855,
+      "worst": 15.940209239191994
+     },
+     "full_psnr": {
+      "mean": 24.746069186685553,
+      "worst": 16.694286460461786
+     },
+     "periph_psnr": {
+      "mean": 24.345901244092694,
+      "worst": 16.854237476647377
+     },
+     "foveal_ssim": {
+      "mean": 0.7396351297517783,
+      "worst": 0.17191429326359597
+     },
+     "full_ssim": {
+      "mean": 0.6172995111111111,
+      "worst": 0.350899
+     },
+     "periph_ssim": {
+      "mean": 0.5968930874408775,
+      "worst": 0.3846093587333579
+     },
+     "foveal_psnr_of_mean_mse": 26.73186894803476,
+     "disc_area_frac_mean": 0.1520101273148148,
+     "kbps_target": 1385.3125
+    }
+   ],
+   "glance": {
+    "bytes": 579063,
+    "kbps": 1544.168,
+    "frames_encoded": 86,
+    "frames_dropped": 4,
+    "keyframes": 2,
+    "max_frame_bytes": 36090,
+    "foveal_psnr": {
+     "mean": 28.919036712447724,
+     "worst": 16.196144767865327
+    },
+    "full_psnr": {
+     "mean": 24.86197687936388,
+     "worst": 17.194100782552916
+    },
+    "periph_psnr": {
+     "mean": 24.454765654597036,
+     "worst": 17.413488266051623
+    },
+    "foveal_ssim": {
+     "mean": 0.7465633438166352,
+     "worst": 0.18599419787128835
+    },
+    "full_ssim": {
+     "mean": 0.6207360111111114,
+     "worst": 0.365068
+    },
+    "periph_ssim": {
+     "mean": 0.599667444716887,
+     "worst": 0.3944801544174076
+    },
+    "foveal_psnr_of_mean_mse": 27.17813989368775,
+    "disc_area_frac_mean": 0.1520101273148148,
+    "kbps_target": 1423.75
+   },
+   "reached": true,
+   "percent_saved": 43.2079041288952
+  },
+  {
+   "experiment": "A",
+   "clip": "csgo_1080p60_10s.y4m",
+   "res": 1080,
+   "frames": 90,
+   "fovea_deg": 5.0,
+   "seed": 1,
+   "start_s": 6.9,
+   "synthetic_gaze": true,
+   "baseline_target_kbps": 4000,
+   "baseline": {
+    "bytes": 1703682,
+    "kbps": 4543.152,
+    "frames_encoded": 75,
+    "frames_dropped": 15,
+    "keyframes": 2,
+    "max_frame_bytes": 102937,
+    "foveal_psnr": {
+     "mean": 28.01026158033654,
+     "worst": 15.102175810715883
+    },
+    "full_psnr": {
+     "mean": 28.50526795122404,
+     "worst": 14.637270570813914
+    },
+    "periph_psnr": {
+     "mean": 28.749250982934416,
+     "worst": 14.554006343365444
+    },
+    "foveal_ssim": {
+     "mean": 0.7077113345637617,
+     "worst": 0.19368811583030154
+    },
+    "full_ssim": {
+     "mean": 0.7336677666666668,
+     "worst": 0.338458
+    },
+    "periph_ssim": {
+     "mean": 0.7393751097831689,
+     "worst": 0.3336161789329345
+    },
+    "foveal_psnr_of_mean_mse": 24.285868465166345,
+    "disc_area_frac_mean": 0.15200748028120714,
+    "kbps_target": 4000
+   },
+   "goal_foveal_psnr": 27.51026158033654,
+   "tol_db": 0.5,
+   "probes": [
+    {
+     "bytes": 1535772,
+     "kbps": 4095.392,
+     "frames_encoded": 90,
+     "frames_dropped": 0,
+     "keyframes": 2,
+     "max_frame_bytes": 100036,
+     "foveal_psnr": {
+      "mean": 30.467105878451648,
+      "worst": 27.441233618942896
+     },
+     "full_psnr": {
+      "mean": 25.970784117719116,
+      "worst": 23.747912265671616
+     },
+     "periph_psnr": {
+      "mean": 25.532812043582982,
+      "worst": 23.395278833646465
+     },
+     "foveal_ssim": {
+      "mean": 0.7963141377746645,
+      "worst": 0.6686144016960175
+     },
+     "full_ssim": {
+      "mean": 0.6648680666666666,
+      "worst": 0.536068
+     },
+     "periph_ssim": {
+      "mean": 0.6427940911724263,
+      "worst": 0.4978850066466103
+     },
+     "foveal_psnr_of_mean_mse": 29.981473311310832,
+     "disc_area_frac_mean": 0.15200748028120714,
+     "kbps_target": 4000
+    },
+    {
+     "bytes": 875341,
+     "kbps": 2334.2426666666665,
+     "frames_encoded": 65,
+     "frames_dropped": 25,
+     "keyframes": 2,
+     "max_frame_bytes": 48929,
+     "foveal_psnr": {
+      "mean": 26.433391881381134,
+      "worst": 14.031253407658834
+     },
+     "full_psnr": {
+      "mean": 23.589734658498955,
+      "worst": 14.266456078725056
+     },
+     "periph_psnr": {
+      "mean": 23.290085247349726,
+      "worst": 14.000122156692164
+     },
+     "foveal_ssim": {
+      "mean": 0.6576430256982391,
+      "worst": 0.19792808306632326
+     },
+     "full_ssim": {
+      "mean": 0.5983587444444446,
+      "worst": 0.377734
+     },
+     "periph_ssim": {
+      "mean": 0.589368059646891,
+      "worst": 0.3556691943852821
+     },
+     "foveal_psnr_of_mean_mse": 22.755496310254912,
+     "disc_area_frac_mean": 0.15200748028120714,
+     "kbps_target": 2020.0
+    },
+    {
+     "bytes": 1234369,
+     "kbps": 3291.6506666666664,
+     "frames_encoded": 86,
+     "frames_dropped": 4,
+     "keyframes": 2,
+     "max_frame_bytes": 74828,
+     "foveal_psnr": {
+      "mean": 29.257407570267514,
+      "worst": 15.745124906939107
+     },
+     "full_psnr": {
+      "mean": 25.507437756199916,
+      "worst": 16.541482310082248
+     },
+     "periph_psnr": {
+      "mean": 25.131952550090773,
+      "worst": 16.71142615737923
+     },
+     "foveal_ssim": {
+      "mean": 0.7505641036366465,
+      "worst": 0.19699766315738743
+     },
+     "full_ssim": {
+      "mean": 0.6456168333333334,
+      "worst": 0.383963
+     },
+     "periph_ssim": {
+      "mean": 0.6284634820053006,
+      "worst": 0.4196132756981227
+     },
+     "foveal_psnr_of_mean_mse": 27.01094578420892,
+     "disc_area_frac_mean": 0.15200748028120714,
+     "kbps_target": 3010.0
+    },
+    {
+     "bytes": 1039434,
+     "kbps": 2771.824,
+     "frames_encoded": 76,
+     "frames_dropped": 14,
+     "keyframes": 2,
+     "max_frame_bytes": 62408,
+     "foveal_psnr": {
+      "mean": 27.89406747602492,
+      "worst": 15.179142956109601
+     },
+     "full_psnr": {
+      "mean": 24.624632296093953,
+      "worst": 14.791215047456728
+     },
+     "periph_psnr": {
+      "mean": 24.300021549138016,
+      "worst": 14.721023231444615
+     },
+     "foveal_ssim": {
+      "mean": 0.6990468882004979,
+      "worst": 0.19661675299332682
+     },
+     "full_ssim": {
+      "mean": 0.6212948777777777,
+      "worst": 0.36157
+     },
+     "periph_ssim": {
+      "mean": 0.6093016686601844,
+      "worst": 0.3612268867957029
+     },
+     "foveal_psnr_of_mean_mse": 24.3742936082233,
+     "disc_area_frac_mean": 0.15200748028120714,
+     "kbps_target": 2515.0
+    },
+    {
+     "bytes": 973742,
+     "kbps": 2596.6453333333334,
+     "frames_encoded": 72,
+     "frames_dropped": 18,
+     "keyframes": 2,
+     "max_frame_bytes": 54880,
+     "foveal_psnr": {
+      "mean": 27.407186516545437,
+      "worst": 15.169532844793292
+     },
+     "full_psnr": {
+      "mean": 24.211760074664877,
+      "worst": 14.790168457727917
+     },
+     "periph_psnr": {
+      "mean": 23.893753143631688,
+      "worst": 14.721447747897889
+     },
+     "foveal_ssim": {
+      "mean": 0.6820713488281964,
+      "worst": 0.19729115131658193
+     },
+     "full_ssim": {
+      "mean": 0.6118804444444446,
+      "worst": 0.362393
+     },
+     "periph_ssim": {
+      "mean": 0.6013239445505102,
+      "worst": 0.3621853852143294
+     },
+     "foveal_psnr_of_mean_mse": 23.864542084623356,
+     "disc_area_frac_mean": 0.15200748028120714,
+     "kbps_target": 2267.5
+    },
+    {
+     "bytes": 1020571,
+     "kbps": 2721.5226666666667,
+     "frames_encoded": 76,
+     "frames_dropped": 14,
+     "keyframes": 2,
+     "max_frame_bytes": 57585,
+     "foveal_psnr": {
+      "mean": 27.83626040916798,
+      "worst": 15.168710109601573
+     },
+     "full_psnr": {
+      "mean": 24.61256774320625,
+      "worst": 14.790289205210186
+     },
+     "periph_psnr": {
+      "mean": 24.29183441101326,
+      "worst": 14.721730781921746
+     },
+     "foveal_ssim": {
+      "mean": 0.6968542582385389,
+      "worst": 0.19748472861307187
+     },
+     "full_ssim": {
+      "mean": 0.6203756333333331,
+      "worst": 0.362365
+     },
+     "periph_ssim": {
+      "mean": 0.608621858514175,
+      "worst": 0.36181865538459423
+     },
+     "foveal_psnr_of_mean_mse": 24.35740282590434,
+     "disc_area_frac_mean": 0.15200748028120714,
+     "kbps_target": 2391.25
+    },
+    {
+     "bytes": 994586,
+     "kbps": 2652.2293333333337,
+     "frames_encoded": 74,
+     "frames_dropped": 16,
+     "keyframes": 2,
+     "max_frame_bytes": 56703,
+     "foveal_psnr": {
+      "mean": 27.65062045047518,
+      "worst": 15.75296048229565
+     },
+     "full_psnr": {
+      "mean": 24.45934908241579,
+      "worst": 15.25825200778363
+     },
+     "periph_psnr": {
+      "mean": 24.139001091223616,
+      "worst": 15.066218186920795
+     },
+     "foveal_ssim": {
+      "mean": 0.6879182997684684,
+      "worst": 0.19817786022308403
+     },
+     "full_ssim": {
+      "mean": 0.6158800333333333,
+      "worst": 0.38097
+     },
+     "periph_ssim": {
+      "mean": 0.6049801897166096,
+      "worst": 0.39641019326409443
+     },
+     "foveal_psnr_of_mean_mse": 24.27983592447208,
+     "disc_area_frac_mean": 0.15200748028120714,
+     "kbps_target": 2329.375
+    }
+   ],
+   "glance": {
+    "bytes": 994586,
+    "kbps": 2652.2293333333337,
+    "frames_encoded": 74,
+    "frames_dropped": 16,
+    "keyframes": 2,
+    "max_frame_bytes": 56703,
+    "foveal_psnr": {
+     "mean": 27.65062045047518,
+     "worst": 15.75296048229565
+    },
+    "full_psnr": {
+     "mean": 24.45934908241579,
+     "worst": 15.25825200778363
+    },
+    "periph_psnr": {
+     "mean": 24.139001091223616,
+     "worst": 15.066218186920795
+    },
+    "foveal_ssim": {
+     "mean": 0.6879182997684684,
+     "worst": 0.19817786022308403
+    },
+    "full_ssim": {
+     "mean": 0.6158800333333333,
+     "worst": 0.38097
+    },
+    "periph_ssim": {
+     "mean": 0.6049801897166096,
+     "worst": 0.39641019326409443
+    },
+    "foveal_psnr_of_mean_mse": 24.27983592447208,
+    "disc_area_frac_mean": 0.15200748028120714,
+    "kbps_target": 2329.375
+   },
+   "reached": true,
+   "percent_saved": 41.62138239413223
+  },
+  {
+   "experiment": "A",
+   "clip": "call-desk.mp4",
+   "res": 720,
+   "frames": 90,
+   "fovea_deg": 3.0,
+   "seed": 1,
+   "start_s": 0.0,
+   "synthetic_gaze": true,
+   "baseline_target_kbps": 2500,
+   "baseline": {
+    "bytes": 860982,
+    "kbps": 2295.952,
+    "frames_encoded": 90,
+    "frames_dropped": 0,
+    "keyframes": 2,
+    "max_frame_bytes": 50589,
+    "foveal_psnr": {
+     "mean": 48.90321106052426,
+     "worst": 40.67229274295639
+    },
+    "full_psnr": {
+     "mean": 49.23162467275786,
+     "worst": 43.079303825480046
+    },
+    "periph_psnr": {
+     "mean": 49.28961717810221,
+     "worst": 43.205040990573515
+    },
+    "foveal_ssim": {
+     "mean": 0.9909590525987924,
+     "worst": 0.9675202447730744
+    },
+    "full_ssim": {
+     "mean": 0.9928844888888888,
+     "worst": 0.982256
+    },
+    "periph_ssim": {
+     "mean": 0.9930029189957075,
+     "worst": 0.9828322255326791
+    },
+    "foveal_psnr_of_mean_mse": 47.27568155248867,
+    "disc_area_frac_mean": 0.05569892939814815,
+    "kbps_target": 2500
+   },
+   "goal_foveal_psnr": 48.40321106052426,
+   "tol_db": 0.5,
+   "probes": [
+    {
+     "bytes": 849324,
+     "kbps": 2264.864,
+     "frames_encoded": 90,
+     "frames_dropped": 0,
+     "keyframes": 2,
+     "max_frame_bytes": 37548,
+     "foveal_psnr": {
+      "mean": 49.03189280033303,
+      "worst": 39.38910797035958
+     },
+     "full_psnr": {
+      "mean": 27.298346163796847,
+      "worst": 26.960411929902314
+     },
+     "periph_psnr": {
+      "mean": 27.051984439895527,
+      "worst": 26.753874108205874
+     },
+     "foveal_ssim": {
+      "mean": 0.9906178168821161,
+      "worst": 0.9544308686044534
+     },
+     "full_ssim": {
+      "mean": 0.8536846444444439,
+      "worst": 0.844246
+     },
+     "periph_ssim": {
+      "mean": 0.8456334145551782,
+      "worst": 0.8368100407095782
+     },
+     "foveal_psnr_of_mean_mse": 47.16156492914774,
+     "disc_area_frac_mean": 0.05569892939814815,
+     "kbps_target": 2500
+    },
+    {
+     "bytes": 447995,
+     "kbps": 1194.6533333333332,
+     "frames_encoded": 90,
+     "frames_dropped": 0,
+     "keyframes": 2,
+     "max_frame_bytes": 24670,
+     "foveal_psnr": {
+      "mean": 46.98793082835819,
+      "worst": 38.91138015239957
+     },
+     "full_psnr": {
+      "mean": 27.289581893161444,
+      "worst": 26.963066338920108
+     },
+     "periph_psnr": {
+      "mean": 27.044605966011943,
+      "worst": 26.756528922879532
+     },
+     "foveal_ssim": {
+      "mean": 0.9867686083716742,
+      "worst": 0.9507581845996945
+     },
+     "full_ssim": {
+      "mean": 0.8526437666666667,
+      "worst": 0.844091
+     },
+     "periph_ssim": {
+      "mean": 0.8447597491513184,
+      "worst": 0.8363546739822414
+     },
+     "foveal_psnr_of_mean_mse": 45.27611832008926,
+     "disc_area_frac_mean": 0.05569892939814815,
+     "kbps_target": 1270.0
+    },
+    {
+     "bytes": 651603,
+     "kbps": 1737.608,
+     "frames_encoded": 90,
+     "frames_dropped": 0,
+     "keyframes": 2,
+     "max_frame_bytes": 35247,
+     "foveal_psnr": {
+      "mean": 48.17750656383721,
+      "worst": 39.096214209339706
+     },
+     "full_psnr": {
+      "mean": 27.292881260429677,
+      "worst": 26.961407143171545
+     },
+     "periph_psnr": {
+      "mean": 27.047018332127223,
+      "worst": 26.754869473537944
+     },
+     "foveal_ssim": {
+      "mean": 0.9892299633551712,
+      "worst": 0.9528295087540373
+     },
+     "full_ssim": {
+      "mean": 0.853354433333333,
+      "worst": 0.844213
+     },
+     "periph_ssim": {
+      "mean": 0.8453662554659183,
+      "worst": 0.8368026986455558
+     },
+     "foveal_psnr_of_mean_mse": 46.38310420168082,
+     "disc_area_frac_mean": 0.05569892939814815,
+     "kbps_target": 1885.0
+    },
+    {
+     "bytes": 747157,
+     "kbps": 1992.4186666666667,
+     "frames_encoded": 90,
+     "frames_dropped": 0,
+     "keyframes": 2,
+     "max_frame_bytes": 38660,
+     "foveal_psnr": {
+      "mean": 48.55166050528566,
+      "worst": 39.28926576129357
+     },
+     "full_psnr": {
+      "mean": 27.296531131451204,
+      "worst": 26.960411929902314
+     },
+     "periph_psnr": {
+      "mean": 27.050412644972695,
+      "worst": 26.753874108205874
+     },
+     "foveal_ssim": {
+      "mean": 0.9899874524393949,
+      "worst": 0.9537868434472214
+     },
+     "full_ssim": {
+      "mean": 0.8535306222222222,
+      "worst": 0.844235
+     },
+     "periph_ssim": {
+      "mean": 0.8455078786925702,
+      "worst": 0.836808991843289
+     },
+     "foveal_psnr_of_mean_mse": 46.76572863364876,
+     "disc_area_frac_mean": 0.05569892939814815,
+     "kbps_target": 2192.5
+    },
+    {
+     "bytes": 702076,
+     "kbps": 1872.2026666666668,
+     "frames_encoded": 90,
+     "frames_dropped": 0,
+     "keyframes": 2,
+     "max_frame_bytes": 35453,
+     "foveal_psnr": {
+      "mean": 48.32162133015601,
+      "worst": 39.19166738840201
+     },
+     "full_psnr": {
+      "mean": 27.295086747554645,
+      "worst": 26.960080242819323
+     },
+     "periph_psnr": {
+      "mean": 27.049108143586587,
+      "worst": 26.753542370450756
+     },
+     "foveal_ssim": {
+      "mean": 0.9896465591876126,
+      "worst": 0.9532820669726326
+     },
+     "full_ssim": {
+      "mean": 0.8534936333333332,
+      "worst": 0.844157
+     },
+     "periph_ssim": {
+      "mean": 0.8454891107798531,
+      "worst": 0.8367313757379109
+     },
+     "foveal_psnr_of_mean_mse": 46.55489434472428,
+     "disc_area_frac_mean": 0.05569892939814815,
+     "kbps_target": 2038.75
+    },
+    {
+     "bytes": 724268,
+     "kbps": 1931.3813333333333,
+     "frames_encoded": 90,
+     "frames_dropped": 0,
+     "keyframes": 2,
+     "max_frame_bytes": 38710,
+     "foveal_psnr": {
+      "mean": 48.47943771186347,
+      "worst": 39.19166738840201
+     },
+     "full_psnr": {
+      "mean": 27.294728821058666,
+      "worst": 26.958753747751274
+     },
+     "periph_psnr": {
+      "mean": 27.04867170979239,
+      "worst": 26.752215672771573
+     },
+     "foveal_ssim": {
+      "mean": 0.989767339121681,
+      "worst": 0.9530557878633359
+     },
+     "full_ssim": {
+      "mean": 0.8535009888888887,
+      "worst": 0.844204
+     },
+     "periph_ssim": {
+      "mean": 0.845489814843499,
+      "worst": 0.8367796235872
+     },
+     "foveal_psnr_of_mean_mse": 46.66871682686012,
+     "disc_area_frac_mean": 0.05569892939814815,
+     "kbps_target": 2115.625
+    },
+    {
+     "bytes": 714019,
+     "kbps": 1904.0506666666668,
+     "frames_encoded": 90,
+     "frames_dropped": 0,
+     "keyframes": 2,
+     "max_frame_bytes": 38833,
+     "foveal_psnr": {
+      "mean": 48.388116779106554,
+      "worst": 39.19166738840201
+     },
+     "full_psnr": {
+      "mean": 27.295463994128266,
+      "worst": 26.960411929902314
+     },
+     "periph_psnr": {
+      "mean": 27.04945171488252,
+      "worst": 26.753874108205874
+     },
+     "foveal_ssim": {
+      "mean": 0.9897377943699731,
+      "worst": 0.9528121026687061
+     },
+     "full_ssim": {
+      "mean": 0.8534850888888887,
+      "worst": 0.844223
+     },
+     "periph_ssim": {
+      "mean": 0.8454746353353757,
+      "worst": 0.8367953565815334
+     },
+     "foveal_psnr_of_mean_mse": 46.60187250881865,
+     "disc_area_frac_mean": 0.05569892939814815,
+     "kbps_target": 2077.1875
+    }
+   ],
+   "glance": {
+    "bytes": 724268,
+    "kbps": 1931.3813333333333,
+    "frames_encoded": 90,
+    "frames_dropped": 0,
+    "keyframes": 2,
+    "max_frame_bytes": 38710,
+    "foveal_psnr": {
+     "mean": 48.47943771186347,
+     "worst": 39.19166738840201
+    },
+    "full_psnr": {
+     "mean": 27.294728821058666,
+     "worst": 26.958753747751274
+    },
+    "periph_psnr": {
+     "mean": 27.04867170979239,
+     "worst": 26.752215672771573
+    },
+    "foveal_ssim": {
+     "mean": 0.989767339121681,
+     "worst": 0.9530557878633359
+    },
+    "full_ssim": {
+     "mean": 0.8535009888888887,
+     "worst": 0.844204
+    },
+    "periph_ssim": {
+     "mean": 0.845489814843499,
+     "worst": 0.8367796235872
+    },
+    "foveal_psnr_of_mean_mse": 46.66871682686012,
+    "disc_area_frac_mean": 0.05569892939814815,
+    "kbps_target": 2115.625
+   },
+   "reached": true,
+   "percent_saved": 15.87884531848518
+  },
+  {
+   "experiment": "A",
+   "clip": "call-desk.mp4",
+   "res": 720,
+   "frames": 90,
+   "fovea_deg": 8.0,
+   "seed": 1,
+   "start_s": 0.0,
+   "synthetic_gaze": true,
+   "baseline_target_kbps": 2500,
+   "baseline": {
+    "bytes": 860982,
+    "kbps": 2295.952,
+    "frames_encoded": 90,
+    "frames_dropped": 0,
+    "keyframes": 2,
+    "max_frame_bytes": 50589,
+    "foveal_psnr": {
+     "mean": 48.799217966972286,
+     "worst": 41.744473956726154
+    },
+    "full_psnr": {
+     "mean": 49.23162467275786,
+     "worst": 43.079303825480046
+    },
+    "periph_psnr": {
+     "mean": 49.7559968220395,
+     "worst": 43.95995157847644
+    },
+    "foveal_ssim": {
+     "mean": 0.9915318459322374,
+     "worst": 0.9753767609143609
+    },
+    "full_ssim": {
+     "mean": 0.9928844888888888,
+     "worst": 0.982256
+    },
+    "periph_ssim": {
+     "mean": 0.993802749988005,
+     "worst": 0.9859170505637886
+    },
+    "foveal_psnr_of_mean_mse": 47.41658798650792,
+    "disc_area_frac_mean": 0.37594942370756174,
+    "kbps_target": 2500
+   },
+   "goal_foveal_psnr": 48.299217966972286,
+   "tol_db": 0.5,
+   "probes": [
+    {
+     "bytes": 883673,
+     "kbps": 2356.4613333333336,
+     "frames_encoded": 90,
+     "frames_dropped": 0,
+     "keyframes": 2,
+     "max_frame_bytes": 67689,
+     "foveal_psnr": {
+      "mean": 47.61112644650504,
+      "worst": 41.77136534183396
+     },
+     "full_psnr": {
+      "mean": 32.12953022381757,
+      "worst": 29.073384334763087
+     },
+     "periph_psnr": {
+      "mean": 30.136511196061402,
+      "worst": 27.813581726834954
+     },
+     "foveal_ssim": {
+      "mean": 0.9900483307111134,
+      "worst": 0.9754170520222789
+     },
+     "full_ssim": {
+      "mean": 0.9424920000000002,
+      "worst": 0.905225
+     },
+     "periph_ssim": {
+      "mean": 0.9157239641118727,
+      "worst": 0.8749767441860465
+     },
+     "foveal_psnr_of_mean_mse": 46.556008143620474,
+     "disc_area_frac_mean": 0.37594942370756174,
+     "kbps_target": 2500
+    }
+   ],
+   "glance": null,
+   "reached": false,
+   "percent_saved": null
+  },
+  {
+   "experiment": "A",
+   "clip": "call-desk.mp4",
+   "res": 720,
+   "frames": 90,
+   "fovea_deg": 5.0,
+   "seed": 2,
+   "start_s": 0.0,
+   "synthetic_gaze": true,
+   "baseline_target_kbps": 2500,
+   "baseline": {
+    "bytes": 860982,
+    "kbps": 2295.952,
+    "frames_encoded": 90,
+    "frames_dropped": 0,
+    "keyframes": 2,
+    "max_frame_bytes": 50589,
+    "foveal_psnr": {
+     "mean": 48.05322519507335,
+     "worst": 43.01591483898826
+    },
+    "full_psnr": {
+     "mean": 49.23162467275786,
+     "worst": 43.079303825480046
+    },
+    "periph_psnr": {
+     "mean": 49.582342092687,
+     "worst": 42.85867834891424
+    },
+    "foveal_ssim": {
+     "mean": 0.991641126115926,
+     "worst": 0.979281328003252
+    },
+    "full_ssim": {
+     "mean": 0.9928844888888888,
+     "worst": 0.982256
+    },
+    "periph_ssim": {
+     "mean": 0.9931622526033191,
+     "worst": 0.9816053324326169
+    },
+    "foveal_psnr_of_mean_mse": 47.7191185403243,
+    "disc_area_frac_mean": 0.15427513744212965,
+    "kbps_target": 2500
+   },
+   "goal_foveal_psnr": 47.55322519507335,
+   "tol_db": 0.5,
+   "probes": [
+    {
+     "bytes": 870213,
+     "kbps": 2320.568,
+     "frames_encoded": 90,
+     "frames_dropped": 0,
+     "keyframes": 2,
+     "max_frame_bytes": 47535,
+     "foveal_psnr": {
+      "mean": 47.896731856454146,
+      "worst": 41.66354133899085
+     },
+     "full_psnr": {
+      "mean": 29.219741705076345,
+      "worst": 27.33718196474864
+     },
+     "periph_psnr": {
+      "mean": 28.50154396630202,
+      "worst": 26.914934008777433
+     },
+     "foveal_ssim": {
+      "mean": 0.991054331311742,
+      "worst": 0.9746053605788773
+     },
+     "full_ssim": {
+      "mean": 0.9016116666666668,
+      "worst": 0.848957
+     },
+     "periph_ssim": {
+      "mean": 0.8856233710500964,
+      "worst": 0.8346555169477212
+     },
+     "foveal_psnr_of_mean_mse": 47.32133318904464,
+     "disc_area_frac_mean": 0.15427513744212965,
+     "kbps_target": 2500
+    },
+    {
+     "bytes": 455312,
+     "kbps": 1214.1653333333334,
+     "frames_encoded": 90,
+     "frames_dropped": 0,
+     "keyframes": 2,
+     "max_frame_bytes": 27452,
+     "foveal_psnr": {
+      "mean": 45.504052861493726,
+      "worst": 40.83114031374593
+     },
+     "full_psnr": {
+      "mean": 29.19731349564513,
+      "worst": 27.271479153172745
+     },
+     "periph_psnr": {
+      "mean": 28.48584864009111,
+      "worst": 26.855913963038788
+     },
+     "foveal_ssim": {
+      "mean": 0.9867386818194304,
+      "worst": 0.9713459551749373
+     },
+     "full_ssim": {
+      "mean": 0.8997365444444447,
+      "worst": 0.845336
+     },
+     "periph_ssim": {
+      "mean": 0.8842005234153087,
+      "worst": 0.8315923146853901
+     },
+     "foveal_psnr_of_mean_mse": 45.15098120243795,
+     "disc_area_frac_mean": 0.15427513744212965,
+     "kbps_target": 1270.0
+    },
+    {
+     "bytes": 664073,
+     "kbps": 1770.8613333333333,
+     "frames_encoded": 90,
+     "frames_dropped": 0,
+     "keyframes": 2,
+     "max_frame_bytes": 35840,
+     "foveal_psnr": {
+      "mean": 46.980978286165595,
+      "worst": 41.255178799276806
+     },
+     "full_psnr": {
+      "mean": 29.208825313396343,
+      "worst": 27.287186023165052
+     },
+     "periph_psnr": {
+      "mean": 28.4927022540234,
+      "worst": 26.867008887643223
+     },
+     "foveal_ssim": {
+      "mean": 0.9896248274439684,
+      "worst": 0.9730006341635276
+     },
+     "full_ssim": {
+      "mean": 0.900975777777778,
+      "worst": 0.847417
+     },
+     "periph_ssim": {
+      "mean": 0.8851327028491768,
+      "worst": 0.8333871856326155
+     },
+     "foveal_psnr_of_mean_mse": 46.5136443450017,
+     "disc_area_frac_mean": 0.15427513744212965,
+     "kbps_target": 1885.0
+    },
+    {
+     "bytes": 763155,
+     "kbps": 2035.08,
+     "frames_encoded": 90,
+     "frames_dropped": 0,
+     "keyframes": 2,
+     "max_frame_bytes": 43266,
+     "foveal_psnr": {
+      "mean": 47.43765357212757,
+      "worst": 41.425512192264605
+     },
+     "full_psnr": {
+      "mean": 29.216203380509462,
+      "worst": 27.330313932890586
+     },
+     "periph_psnr": {
+      "mean": 28.499000613058435,
+      "worst": 26.90950238491643
+     },
+     "foveal_ssim": {
+      "mean": 0.9903731589590301,
+      "worst": 0.9736437735439983
+     },
+     "full_ssim": {
+      "mean": 0.9012851666666665,
+      "worst": 0.848591
+     },
+     "periph_ssim": {
+      "mean": 0.8853619998508113,
+      "worst": 0.8344148761934193
+     },
+     "foveal_psnr_of_mean_mse": 46.92320776772941,
+     "disc_area_frac_mean": 0.15427513744212965,
+     "kbps_target": 2192.5
+    },
+    {
+     "bytes": 814981,
+     "kbps": 2173.2826666666665,
+     "frames_encoded": 90,
+     "frames_dropped": 0,
+     "keyframes": 2,
+     "max_frame_bytes": 46294,
+     "foveal_psnr": {
+      "mean": 47.673996294467806,
+      "worst": 41.367988903373686
+     },
+     "full_psnr": {
+      "mean": 29.217413812933078,
+      "worst": 27.329230498977264
+     },
+     "periph_psnr": {
+      "mean": 28.499725002113962,
+      "worst": 26.90733163604466
+     },
+     "foveal_ssim": {
+      "mean": 0.9907636984480382,
+      "worst": 0.9737936312637199
+     },
+     "full_ssim": {
+      "mean": 0.9014037444444448,
+      "worst": 0.848532
+     },
+     "periph_ssim": {
+      "mean": 0.8854322494901019,
+      "worst": 0.8342504015494238
+     },
+     "foveal_psnr_of_mean_mse": 47.11664429320429,
+     "disc_area_frac_mean": 0.15427513744212965,
+     "kbps_target": 2346.25
+    },
+    {
+     "bytes": 792490,
+     "kbps": 2113.3066666666664,
+     "frames_encoded": 90,
+     "frames_dropped": 0,
+     "keyframes": 2,
+     "max_frame_bytes": 44904,
+     "foveal_psnr": {
+      "mean": 47.58509946776647,
+      "worst": 41.54289622497704
+     },
+     "full_psnr": {
+      "mean": 29.21839289656843,
+      "worst": 27.33392733256574
+     },
+     "periph_psnr": {
+      "mean": 28.50079999591736,
+      "worst": 26.912760543979868
+     },
+     "foveal_ssim": {
+      "mean": 0.9906423525910624,
+      "worst": 0.9742369603512293
+     },
+     "full_ssim": {
+      "mean": 0.9014332888888887,
+      "worst": 0.848823
+     },
+     "periph_ssim": {
+      "mean": 0.8854861596327658,
+      "worst": 0.8346455822376814
+     },
+     "foveal_psnr_of_mean_mse": 47.067985688007774,
+     "disc_area_frac_mean": 0.15427513744212965,
+     "kbps_target": 2269.375
+    },
+    {
+     "bytes": 777210,
+     "kbps": 2072.56,
+     "frames_encoded": 90,
+     "frames_dropped": 0,
+     "keyframes": 2,
+     "max_frame_bytes": 44904,
+     "foveal_psnr": {
+      "mean": 47.499289085114825,
+      "worst": 41.425512192264605
+     },
+     "full_psnr": {
+      "mean": 29.216336091137656,
+      "worst": 27.320212378665907
+     },
+     "periph_psnr": {
+      "mean": 28.498951953233266,
+      "worst": 26.899381493533426
+     },
+     "foveal_ssim": {
+      "mean": 0.9904893431231474,
+      "worst": 0.973931000840131
+     },
+     "full_ssim": {
+      "mean": 0.9013377999999999,
+      "worst": 0.848141
+     },
+     "periph_ssim": {
+      "mean": 0.8854007428334654,
+      "worst": 0.8339777489516597
+     },
+     "foveal_psnr_of_mean_mse": 46.97252751345833,
+     "disc_area_frac_mean": 0.15427513744212965,
+     "kbps_target": 2230.9375
+    }
+   ],
+   "glance": {
+    "bytes": 792490,
+    "kbps": 2113.3066666666664,
+    "frames_encoded": 90,
+    "frames_dropped": 0,
+    "keyframes": 2,
+    "max_frame_bytes": 44904,
+    "foveal_psnr": {
+     "mean": 47.58509946776647,
+     "worst": 41.54289622497704
+    },
+    "full_psnr": {
+     "mean": 29.21839289656843,
+     "worst": 27.33392733256574
+    },
+    "periph_psnr": {
+     "mean": 28.50079999591736,
+     "worst": 26.912760543979868
+    },
+    "foveal_ssim": {
+     "mean": 0.9906423525910624,
+     "worst": 0.9742369603512293
+    },
+    "full_ssim": {
+     "mean": 0.9014332888888887,
+     "worst": 0.848823
+    },
+    "periph_ssim": {
+     "mean": 0.8854861596327658,
+     "worst": 0.8346455822376814
+    },
+    "foveal_psnr_of_mean_mse": 47.067985688007774,
+    "disc_area_frac_mean": 0.15427513744212965,
+    "kbps_target": 2269.375
+   },
+   "reached": true,
+   "percent_saved": 7.955102429551397
+  },
+  {
+   "experiment": "A",
+   "clip": "call-desk.mp4",
+   "res": 720,
+   "frames": 90,
+   "fovea_deg": 5.0,
+   "seed": 3,
+   "start_s": 0.0,
+   "synthetic_gaze": true,
+   "baseline_target_kbps": 2500,
+   "baseline": {
+    "bytes": 860982,
+    "kbps": 2295.952,
+    "frames_encoded": 90,
+    "frames_dropped": 0,
+    "keyframes": 2,
+    "max_frame_bytes": 50589,
+    "foveal_psnr": {
+     "mean": 49.20894084185987,
+     "worst": 41.03822169230759
+    },
+    "full_psnr": {
+     "mean": 49.23162467275786,
+     "worst": 43.079303825480046
+    },
+    "periph_psnr": {
+     "mean": 49.34248808119994,
+     "worst": 43.570653693383335
+    },
+    "foveal_ssim": {
+     "mean": 0.9917171099830244,
+     "worst": 0.9725400612449526
+    },
+    "full_ssim": {
+     "mean": 0.9928844888888888,
+     "worst": 0.982256
+    },
+    "periph_ssim": {
+     "mean": 0.9931286197342839,
+     "worst": 0.9840171825177392
+    },
+    "foveal_psnr_of_mean_mse": 47.43145388669829,
+    "disc_area_frac_mean": 0.13765163242669753,
+    "kbps_target": 2500
+   },
+   "goal_foveal_psnr": 48.70894084185987,
+   "tol_db": 0.5,
+   "probes": [
+    {
+     "bytes": 886659,
+     "kbps": 2364.424,
+     "frames_encoded": 90,
+     "frames_dropped": 0,
+     "keyframes": 2,
+     "max_frame_bytes": 53818,
+     "foveal_psnr": {
+      "mean": 48.54517962685737,
+      "worst": 41.03822169230759
+     },
+     "full_psnr": {
+      "mean": 28.58262197807609,
+      "worst": 27.14713564428579
+     },
+     "periph_psnr": {
+      "mean": 27.947050322160965,
+      "worst": 26.750291575917725
+     },
+     "foveal_ssim": {
+      "mean": 0.9909321145922498,
+      "worst": 0.9727023983089886
+     },
+     "full_ssim": {
+      "mean": 0.884294366666667,
+      "worst": 0.846838
+     },
+     "periph_ssim": {
+      "mean": 0.8678344745010531,
+      "worst": 0.8325989618500712
+     },
+     "foveal_psnr_of_mean_mse": 46.95316951988927,
+     "disc_area_frac_mean": 0.13765163242669753,
+     "kbps_target": 2500
+    }
+   ],
+   "glance": null,
+   "reached": false,
+   "percent_saved": null
+  }
+ ]
+}

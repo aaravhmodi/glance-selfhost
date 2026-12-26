@@ -1,0 +1,5 @@
+[
+  { "id": "call-desk",    "file": "call-desk.mp4",    "title": "Video call: woman at a desk", "seconds": 15 },
+  { "id": "call-plants",  "file": "call-plants.mp4",  "title": "Video call: man with earphones", "seconds": 10 },
+  { "id": "call-teacher", "file": "call-teacher.mp4", "title": "Video call: online class", "seconds": 10 }
+]

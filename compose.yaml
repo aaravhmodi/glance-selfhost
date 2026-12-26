@@ -1,0 +1,7 @@
+# http://localhost:8095 works as is. Other devices need HTTPS (camera and WebCodecs require it), for example:
+#   tailscale serve --bg --https=8445 http://127.0.0.1:8095
+services:
+  web:
+    build: .
+    ports: ["127.0.0.1:8095:80"]
+    restart: unless-stopped
