@@ -1,8 +1,12 @@
 <div align="center">
 
+<img src="docs/logo.svg" width="76" alt="">
+
 # Glance
 
-**Gaze-contingent video compression for video calls: track where the viewer looks, spend bits there,<br>and measure honestly whether it beats a normal encoder.**
+**Spend video bits where the viewer is looking.**
+
+Gaze-tracked video compression from an ordinary webcam, in the browser,<br>with an honest test of whether it beats a normal encoder.
 
 ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
 ![WebGL2](https://img.shields.io/badge/WebGL2-990000?style=flat-square&logo=webgl&logoColor=white)
@@ -11,34 +15,97 @@
 ![Python](https://img.shields.io/badge/Python-ffmpeg_harness-3776AB?style=flat-square&logo=python&logoColor=white)
 ![Local-first](https://img.shields.io/badge/local--first-no_external_requests-1f4d35?style=flat-square)
 
-[What it does](#what-it-does) · [Results](#results) · [How it works](#how-it-works) · [Run it](#run-it) · [Keys](#keys) · [Experiments](#experiments) · [Limits](#limits-and-what-is-not-measured)
+[What it does](#what-it-does) · [Try it](#try-it) · [Results](#results) · [How it works](#how-it-works) · [Limits](#limits-and-what-is-not-measured)
+
+<img src="docs/glance.png" width="880" alt="A normal stream beside the foveated stream, sharp only around the gaze point">
+
+<sub>The demo on its built-in test pattern. The percentage compares the same quantiser setting, not equal quality: see <a href="#results">Results</a> for the fair comparison.</sub>
 
 </div>
 
-<p align="center"><img src="docs/glance.png" width="880" alt="A normal stream beside the foveated stream, sharp only around the gaze point"></p>
-
-<sub align="center">The browser demo on its synthetic test pattern. The percentage compares the same quantiser setting, not equal quality: see <a href="#results">Results</a> for the fair comparison.</sub>
-
 ## What it does
 
-The eye only sees sharply in a small patch (the fovea, about 5° across). Everything outside it can be
-coarser without the viewer noticing. Glance puts that to work on a video call:
+Your eye only sees sharply in a small patch (about 5° across). Everything outside it can be coarser without you noticing. Glance applies that to video calls.
 
-1. **Tracks the gaze** from an ordinary webcam, in the browser, with no gaze hardware.
-2. **Foveates the video** so it is sharp where you look and progressively blurred elsewhere.
-3. **Encodes two streams** from the same frames (normal and foveated), decodes both, and shows them
-   side by side with live bitrate and percent saved.
-4. **Tests whether the idea holds up** in an offline harness that scores quality where the viewer
-   actually looks, against an untouched baseline, with the baseline given exactly the same encoder
-   settings.
+<table>
+<tr>
+<td width="50%" valign="top">
 
-The second half is the point of the repo. Most "attention-aware compression" demos stop at a
-before/after image. This one reports the cases where it **loses**.
+**Tracks your gaze**
+
+From a normal webcam, in the browser. Nine dots to calibrate, no special hardware.
+
+</td>
+<td width="50%" valign="top">
+
+**Sharp where you look**
+
+The video is progressively blurred away from your gaze, before it is encoded.
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+**Side by side, live**
+
+A normal and a foveated stream from the same frames, with bitrate and percent saved.
+
+</td>
+<td width="50%" valign="top">
+
+**Reports where it loses**
+
+An offline harness scores quality where the viewer looks, against a baseline with identical encoder settings.
+
+</td>
+</tr>
+</table>
+
+## Try it
+
+You need Chrome, and either Docker or Node 22+. Everything runs on your machine and makes no external requests.
+
+**1. Start it.**
+
+```sh
+git clone https://github.com/aaravhmodi/glance-selfhost && cd glance-selfhost
+docker compose up -d --build   # http://localhost:8095
+```
+
+For development instead: `cd web && npm ci && npm run dev` (http://localhost:5173).
+
+**2. Tell it your screen width**, so degrees are right: add `?screencm=<width in cm>` to the address (and `&dist=<cm>` if you do not sit 60 cm away).
+
+**3. Allow the webcam, then press:**
+
+| Key | What happens |
+| --- | --- |
+| **C** | Follow the 9 dots to calibrate |
+| **T** | Test the accuracy, in degrees |
+| **E** then **S** | Start both encoders and show them side by side |
+| **R** | Tint the picture to show where the bits go |
+
+No webcam? Press **E** then **S** and move the mouse: it stands in for your gaze. Video clips are not included; [`web/public/clips/CREDITS.md`](web/public/clips/CREDITS.md) says how to add them.
+
+## Keys
+
+| Key | Action |
+|---|---|
+| `M` | Toggle mouse or eyes as the gaze source (falls back to the mouse after 500 ms without a face) |
+| `C` | Calibrate (Esc cancels) · `X` recenter · `T` validate accuracy |
+| `V` | Camera view with landmarks, eye corners and iris circles |
+| `1`-`9` | Pick a source: clips, then webcam |
+| `F` | Preview the foveation on the main view |
+| `E` | Start the two encoders · `S` split screen with live kbps and percent saved |
+| `R` | Reveal: tint the quality map (red sharp, blue coarse); drawn on the viewer only, never encoded |
+| `B` | Bad-network mode: both encoders at 500 kbps CBR |
+| `G` | Record the gaze trace; a second press downloads JSON |
 
 ## Results
 
 Foveal PSNR is measured in a disc around the true gaze point. All gaze traces are **synthetic**
-(seeded generators), clips are the ones in `web/public/clips/`, and every comparison uses identical
+(seeded generators), clips are those listed in `web/public/clips/CREDITS.md`, and every comparison uses identical
 encoder flags for both streams.
 
 | Method | Video-call clips, equal bitrate | Busy, screen and game clips, equal bitrate | Bitrate saved at equal foveal quality |
@@ -115,43 +182,6 @@ flowchart LR
 | Display | `video/decoder.ts`, `ui/split.ts`, `metrics/` | Both streams decoded side by side; per-second kbps, percent saved, live foveal PSNR and SSIM |
 | Offline harness | `offline/experiments/` | Pure Python and ffmpeg: traces, ROI and layered encoders, transport loss, report generator, skeptic |
 
-## Run it
-
-```sh
-git clone https://github.com/aaravhmodi/glance-selfhost && cd glance-selfhost
-```
-
-With Docker: `docker compose up -d --build`, then open http://localhost:8095. For development, Node 22+ and Chrome (WebCodecs and WebGL2).
-
-```text
-cd web
-npm ci
-npm run dev        # http://localhost:5173
-```
-
-Add `?screencm=<width of your screen in cm>`: browsers cannot know physical size, and the degree
-conversion depends on it (also `&dist=<cm>`, default 60). Allow the webcam when asked.
-
-Everything runs on-device. The MediaPipe models and WASM are served locally, and the smoke test
-asserts **zero external requests**.
-
-**Quick path:** press **C** and follow the 9 dots, **T** to validate (read the verdict in degrees),
-**1-3** to pick a clip, **E** then **S** for the split screen, **R** to see where the bits go.
-
-## Keys
-
-| Key | Action |
-|---|---|
-| `M` | Toggle mouse or eyes as the gaze source (falls back to the mouse after 500 ms without a face) |
-| `C` | Calibrate (Esc cancels) · `X` recenter · `T` validate accuracy |
-| `V` | Camera view with landmarks, eye corners and iris circles |
-| `1`-`9` | Pick a source: clips, then webcam |
-| `F` | Preview the foveation on the main view |
-| `E` | Start the two encoders · `S` split screen with live kbps and percent saved |
-| `R` | Reveal: tint the quality map (red sharp, blue coarse); drawn on the viewer only, never encoded |
-| `B` | Bad-network mode: both encoders at 500 kbps CBR |
-| `G` | Record the gaze trace; a second press downloads JSON |
-
 ## Experiments
 
 ```text
@@ -185,7 +215,7 @@ cd web && npm run smoke    # build, unit tests, then headless Chrome with a fake
 - **The browser demo shows the weakest method.** WebCodecs has no per-region QP, so the in-browser
   ~50 % smaller size at the same QP is not an equal-quality result and should not be quoted as
   bandwidth saving.
-- **Clips** are three Mixkit video-call clips under the Mixkit free license (`web/public/clips/CREDITS.md`).
+- **Clips are not included.** See `web/public/clips/CREDITS.md` to download them.
 
 ## Layout
 
