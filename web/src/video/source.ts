@@ -99,6 +99,10 @@ export class SourceManager {
         const list = await (await fetch('/clips/clips.json')).json()
         if (Array.isArray(list)) this.clips = list.filter((c) => c && typeof c.file === 'string' && typeof c.id === 'string')
       } catch { /* no clips served: synthetic fallback below */ }
+      // clip files are not in the repo: offer only the ones that have been downloaded
+      const found = await Promise.all(this.clips.map((c) => fetch('/clips/' + encodeURIComponent(c.file), { method: 'HEAD' })
+        .then((r) => r.ok && (r.headers.get('content-type') ?? '').startsWith('video'), () => false)))
+      this.clips = this.clips.filter((_, i) => found[i])
     }
     for (const c of this.clips) this.options.push({ id: c.id, label: c.title ?? c.id, kind: 'clip' })
     if (this.clips.length === 0) this.options.push({ id: 'synthetic', label: 'Synthetic test pattern', kind: 'synthetic' })

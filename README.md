@@ -15,6 +15,10 @@
 
 </div>
 
+<p align="center"><img src="docs/glance.png" width="880" alt="A normal stream beside the foveated stream, sharp only around the gaze point"></p>
+
+<sub align="center">The browser demo on its synthetic test pattern. The percentage compares the same quantiser setting, not equal quality: see <a href="#results">Results</a> for the fair comparison.</sub>
+
 ## What it does
 
 The eye only sees sharply in a small patch (the fovea, about 5° across). Everything outside it can be
@@ -112,6 +116,10 @@ flowchart LR
 | Offline harness | `offline/experiments/` | Pure Python and ffmpeg: traces, ROI and layered encoders, transport loss, report generator, skeptic |
 
 ## Run it
+
+```sh
+git clone https://github.com/aaravhmodi/glance-selfhost && cd glance-selfhost
+```
 
 With Docker: `docker compose up -d --build`, then open http://localhost:8095. For development, Node 22+ and Chrome (WebCodecs and WebGL2).
 
