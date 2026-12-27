@@ -25,12 +25,6 @@ Gaze-tracked video compression from an ordinary webcam, in the browser,<br>with 
 
 </div>
 
-## Architecture diagram
-
-[![Architecture diagram of aaravhmodi/glance-selfhost](https://gitdiagram.com/aaravhmodi/glance-selfhost/diagram.png)](https://gitdiagram.com/aaravhmodi/glance-selfhost)
-
-Drawn from the code by [GitDiagram](https://gitdiagram.com/aaravhmodi/glance-selfhost). Click the picture to explore it.
-
 ## What it does
 
 Your eye only sees sharply in a small patch (about 5° across). Everything outside it can be coarser without you noticing. Glance applies that to video calls.
@@ -189,6 +183,109 @@ flowchart LR
 | Encoding | `video/encoders.ts`, `video/rate.ts` | Two VP9 `vp09.00.31.08` realtime encoders, same QP, keyframe every 2 s, frame pairs dropped together; CBR 500 kbps for bad-network mode |
 | Display | `video/decoder.ts`, `ui/split.ts`, `metrics/` | Both streams decoded side by side; per-second kbps, percent saved, live foveal PSNR and SSIM |
 | Offline harness | `offline/experiments/` | Pure Python and ffmpeg: traces, ROI and layered encoders, transport loss, report generator, skeptic |
+
+<!-- architecture-diagram -->
+### Architecture diagram
+
+```mermaid
+flowchart TD
+
+subgraph group_viewer_and_capture["Viewer and capture"]
+  node_viewer(("Viewer"))
+  node_webcam{{"Webcam"}}
+  node_app_shell["App shell<br/>[app.ts]"]
+  node_camera_view["Camera view<br/>[camview.ts]"]
+  node_video_source["Video source<br/>[source.ts]"]
+end
+
+subgraph group_gaze_tracking["Gaze tracking"]
+  node_calibration["Calibration<br/>[calib.ts]"]
+  node_feature_extraction["Feature extraction<br/>[features.ts]"]
+  node_gaze_filter["Gaze filter<br/>[filter.ts]"]
+  node_regression_model["Regression model<br/>[regression.ts]"]
+  node_gaze_tracker["Gaze tracker<br/>[tracker.ts]"]
+  node_accuracy_validation["Accuracy validation<br/>[accuracy.ts]"]
+  node_validation_runner["Validation runner<br/>[validate.ts]"]
+end
+
+subgraph group_foveated_video["Foveated video"]
+  node_fovea_model["Fovea model<br/>[fovea.ts]"]
+  node_foveation["Foveation<br/>[foveate.ts]"]
+  node_rate_allocation["Rate allocation<br/>[rate.ts]"]
+  node_encoders["Encoders<br/>[encoders.ts]"]
+  node_stream_decoder["Stream decoder<br/>[decoder.ts]"]
+  node_split_view["Split view<br/>[split.ts]"]
+end
+
+subgraph group_measurement["Measurement"]
+  node_bitrate_meter["Bitrate meter<br/>[meter.ts]"]
+  node_quality_metrics["Quality metrics<br/>[quality.ts]"]
+end
+
+subgraph group_offline_benchmark["Offline benchmark"]
+  node_pipeline["Pipeline<br/>[pipeline.py]"]
+  node_fovea_model_2["Fovea model<br/>[fovea.py]"]
+  node_layer_model["Layer model<br/>[layers.py]"]
+  node_roi_analysis["ROI analysis<br/>[roi.py]"]
+end
+
+node_viewer -->|"opens app"| node_app_shell
+node_webcam -->|"feeds camera"| node_camera_view
+node_app_shell -->|"runs calibration"| node_calibration
+node_app_shell -->|"decodes streams"| node_stream_decoder
+node_app_shell -->|"runs validation"| node_validation_runner
+node_calibration -->|"fits regression"| node_regression_model
+node_regression_model -.->|"predicts gaze"| node_gaze_tracker
+node_gaze_tracker -->|"extracts features"| node_feature_extraction
+node_gaze_tracker -->|"filters gaze"| node_gaze_filter
+node_validation_runner -->|"measures accuracy"| node_accuracy_validation
+node_app_shell -->|"captures video"| node_video_source
+node_video_source -.->|"foveates frames"| node_foveation
+node_foveation -->|"shapes fovea"| node_fovea_model
+node_foveation -.->|"encodes layers"| node_encoders
+node_encoders -->|"allocates bits"| node_rate_allocation
+node_layer_model -->|"uses"| node_pipeline
+node_roi_analysis -->|"uses"| node_pipeline
+node_pipeline -->|"uses"| node_fovea_model_2
+node_bitrate_meter -->|"uses"| node_quality_metrics
+node_app_shell -->|"uses"| node_split_view
+
+click node_app_shell "https://github.com/aaravhmodi/glance-selfhost/blob/main/web/src/app.ts"
+click node_camera_view "https://github.com/aaravhmodi/glance-selfhost/blob/main/web/src/ui/camview.ts"
+click node_video_source "https://github.com/aaravhmodi/glance-selfhost/blob/main/web/src/video/source.ts"
+click node_calibration "https://github.com/aaravhmodi/glance-selfhost/blob/main/web/src/gaze/calib.ts"
+click node_feature_extraction "https://github.com/aaravhmodi/glance-selfhost/blob/main/web/src/gaze/features.ts"
+click node_gaze_filter "https://github.com/aaravhmodi/glance-selfhost/blob/main/web/src/gaze/filter.ts"
+click node_regression_model "https://github.com/aaravhmodi/glance-selfhost/blob/main/web/src/gaze/regression.ts"
+click node_gaze_tracker "https://github.com/aaravhmodi/glance-selfhost/blob/main/web/src/gaze/tracker.ts"
+click node_accuracy_validation "https://github.com/aaravhmodi/glance-selfhost/blob/main/web/src/gaze/accuracy.ts"
+click node_validation_runner "https://github.com/aaravhmodi/glance-selfhost/blob/main/web/src/gaze/validate.ts"
+click node_fovea_model "https://github.com/aaravhmodi/glance-selfhost/blob/main/web/src/video/fovea.ts"
+click node_foveation "https://github.com/aaravhmodi/glance-selfhost/blob/main/web/src/video/foveate.ts"
+click node_rate_allocation "https://github.com/aaravhmodi/glance-selfhost/blob/main/web/src/video/rate.ts"
+click node_encoders "https://github.com/aaravhmodi/glance-selfhost/blob/main/web/src/video/encoders.ts"
+click node_stream_decoder "https://github.com/aaravhmodi/glance-selfhost/blob/main/web/src/video/decoder.ts"
+click node_split_view "https://github.com/aaravhmodi/glance-selfhost/blob/main/web/src/ui/split.ts"
+click node_bitrate_meter "https://github.com/aaravhmodi/glance-selfhost/blob/main/web/src/metrics/meter.ts"
+click node_quality_metrics "https://github.com/aaravhmodi/glance-selfhost/blob/main/web/src/metrics/quality.ts"
+click node_pipeline "https://github.com/aaravhmodi/glance-selfhost/blob/main/offline/experiments/pipeline.py"
+click node_fovea_model_2 "https://github.com/aaravhmodi/glance-selfhost/blob/main/offline/experiments/fovea.py"
+click node_layer_model "https://github.com/aaravhmodi/glance-selfhost/blob/main/offline/experiments/layers.py"
+click node_roi_analysis "https://github.com/aaravhmodi/glance-selfhost/blob/main/offline/experiments/roi.py"
+
+classDef toneNeutral fill:#f8fafc,stroke:#334155,stroke-width:1.5px,color:#0f172a
+classDef toneBlue fill:#dbeafe,stroke:#2563eb,stroke-width:1.5px,color:#172554
+classDef toneAmber fill:#fef3c7,stroke:#d97706,stroke-width:1.5px,color:#78350f
+classDef toneMint fill:#dcfce7,stroke:#16a34a,stroke-width:1.5px,color:#14532d
+classDef toneRose fill:#ffe4e6,stroke:#e11d48,stroke-width:1.5px,color:#881337
+classDef toneIndigo fill:#e0e7ff,stroke:#4f46e5,stroke-width:1.5px,color:#312e81
+classDef toneTeal fill:#ccfbf1,stroke:#0f766e,stroke-width:1.5px,color:#134e4a
+class node_viewer,node_webcam,node_app_shell,node_camera_view,node_video_source toneBlue
+class node_calibration,node_feature_extraction,node_gaze_filter,node_regression_model,node_gaze_tracker,node_accuracy_validation,node_validation_runner toneAmber
+class node_fovea_model,node_foveation,node_rate_allocation,node_encoders,node_stream_decoder,node_split_view toneMint
+class node_bitrate_meter,node_quality_metrics toneRose
+class node_pipeline,node_fovea_model_2,node_layer_model,node_roi_analysis toneIndigo
+```
 
 ## Experiments
 
