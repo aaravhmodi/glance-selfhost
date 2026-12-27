@@ -17,9 +17,9 @@ Gaze-tracked video compression from an ordinary webcam, in the browser,<br>with 
 
 [What it does](#what-it-does) · [Try it](#try-it) · [Results](#results) · [How it works](#how-it-works) · [Limits](#limits-and-what-is-not-measured)
 
-<a href="docs/demo.mp4"><img src="docs/demo.webp" width="880" alt="Demo video of glance"></a>
+<img src="docs/demo.webp" width="880" alt="Demo video of glance">
 
-<p><a href="docs/demo.mp4"><b>▶ Watch the 35-second demo</b></a></p>
+<p><a href="docs/demo.mp4?raw=true">Download the 35-second demo as MP4</a></p>
 
 <sub>The demo on its built-in test pattern. The percentage compares the same quantiser setting, not equal quality: see <a href="#results">Results</a> for the fair comparison.</sub>
 
