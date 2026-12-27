@@ -25,6 +25,12 @@ Gaze-tracked video compression from an ordinary webcam, in the browser,<br>with 
 
 </div>
 
+## Architecture diagram
+
+[![Architecture diagram of aaravhmodi/glance-selfhost](https://gitdiagram.com/aaravhmodi/glance-selfhost/diagram.png)](https://gitdiagram.com/aaravhmodi/glance-selfhost)
+
+Drawn from the code by [GitDiagram](https://gitdiagram.com/aaravhmodi/glance-selfhost). Click the picture to explore it.
+
 ## What it does
 
 Your eye only sees sharply in a small patch (about 5° across). Everything outside it can be coarser without you noticing. Glance applies that to video calls.
